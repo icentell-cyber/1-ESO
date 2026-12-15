@@ -7,23 +7,25 @@
 <link rel="stylesheet" href="../estil.css">
 </head>
 <body class="t2">
-<div class="pagina">
 
-<a class="tornar" href="../">← Tots els temes</a>
-<header class="cap-tema">
-  <div class="dins">
-    <img src="../img/temes/primeres-civilitzacions.png" alt="">
+<header class="hero">
+  <div class="hero-in">
     <div>
-      <span class="xip">Tema 3</span>
+      <a class="tornar" href="../">← Tots els temes</a><br>
+      <span class="kicker">Tema 3</span>
       <h1>Les primeres civilitzacions</h1>
-      <p class="intro">Per què van néixer a la vora dels rius, com s'organitzaven i què ens han deixat.</p>
+      <p>Per què van néixer a la vora dels rius, com s'organitzaven i què ens han deixat.</p>
     </div>
+    <img class="hero-img" src="../img/temes/primeres-civilitzacions.png" alt="">
   </div>
 </header>
-<ul class="index-apartats">
-  <li><a href="#apartat-1"><span>3.1</span> Mesopotàmia</a></li>
-  <li><a href="#apartat-2"><span>3.2</span> Egipte</a></li>
-</ul>
+
+<nav class="toc" aria-label="Apartats">
+  <ul>
+    <li><a href="#apartat-1"><span>3.1</span> Mesopotàmia</a></li>
+    <li><a href="#apartat-2"><span>3.2</span> Egipte</a></li>
+  </ul>
+</nav>
 
 <main>
   <!-- MATERIALS: dins de cada <div class="grid"> copia un bloc com aquest i canvia'l:
@@ -37,7 +39,7 @@
       Quan afegeixis el primer material d'un apartat, esborra la línia <div class="empty">…</div>. -->
 
   <section class="apartat" id="apartat-1">
-    <h2><span class="n">3.1</span>Mesopotàmia</h2>
+    <div class="unit-head"><span class="unit-num">3.1</span><h2>Mesopotàmia</h2></div>
     <p>El país entre dos rius: ciutats, escriptura, societat i llegat.</p>
     <div class="grid">
       <div class="empty">Encara no hi ha materials.</div>
@@ -45,7 +47,7 @@
   </section>
 
   <section class="apartat" id="apartat-2">
-    <h2><span class="n">3.2</span>Egipte</h2>
+    <div class="unit-head"><span class="unit-num">3.2</span><h2>Egipte</h2></div>
     <p>La civilització del Nil: faraons, piràmides, religió i vida quotidiana.</p>
     <div class="grid">
       <div class="empty">Encara no hi ha materials.</div>
@@ -54,6 +56,5 @@
 </main>
 
 <footer>Materials · 1r ESO</footer>
-</div>
 </body>
 </html>

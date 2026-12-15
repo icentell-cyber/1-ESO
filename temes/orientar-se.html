@@ -7,26 +7,28 @@
 <link rel="stylesheet" href="../estil.css">
 </head>
 <body class="t5">
-<div class="pagina">
 
-<a class="tornar" href="../">← Tots els temes</a>
-<header class="cap-tema">
-  <div class="dins">
-    <img src="../img/temes/orientar-se.png" alt="">
+<header class="hero">
+  <div class="hero-in">
     <div>
-      <span class="xip">Tema 6</span>
+      <a class="tornar" href="../">← Tots els temes</a><br>
+      <span class="kicker">Tema 6</span>
       <h1>Orientar-se</h1>
-      <p class="intro">Com ens situem a la Terra: direccions, coordenades, hores i mapes.</p>
+      <p>Com ens situem a la Terra: direccions, coordenades, hores i mapes.</p>
     </div>
+    <img class="hero-img" src="../img/temes/orientar-se.png" alt="">
   </div>
 </header>
-<ul class="index-apartats">
-  <li><a href="#apartat-1"><span>6.1</span> Punts cardinals i direccions</a></li>
-  <li><a href="#apartat-2"><span>6.2</span> Paral·lels i meridians, tròpics i cercles polars</a></li>
-  <li><a href="#apartat-3"><span>6.3</span> Latitud i longitud (GPS)</a></li>
-  <li><a href="#apartat-4"><span>6.4</span> Fusos horaris</a></li>
-  <li><a href="#apartat-5"><span>6.5</span> Cartografia i mapes</a></li>
-</ul>
+
+<nav class="toc" aria-label="Apartats">
+  <ul>
+    <li><a href="#apartat-1"><span>6.1</span> Punts cardinals i direccions</a></li>
+    <li><a href="#apartat-2"><span>6.2</span> Paral·lels i meridians, tròpics i cercles polars</a></li>
+    <li><a href="#apartat-3"><span>6.3</span> Latitud i longitud (GPS)</a></li>
+    <li><a href="#apartat-4"><span>6.4</span> Fusos horaris</a></li>
+    <li><a href="#apartat-5"><span>6.5</span> Cartografia i mapes</a></li>
+  </ul>
+</nav>
 
 <main>
   <!-- MATERIALS: dins de cada <div class="grid"> copia un bloc com aquest i canvia'l:
@@ -40,7 +42,7 @@
       Quan afegeixis el primer material d'un apartat, esborra la línia <div class="empty">…</div>. -->
 
   <section class="apartat" id="apartat-1">
-    <h2><span class="n">6.1</span>Punts cardinals i direccions</h2>
+    <div class="unit-head"><span class="unit-num">6.1</span><h2>Punts cardinals i direccions</h2></div>
     <p>Septentrional, meridional, llevant, ponent, orient i occident.</p>
     <div class="grid">
       <div class="empty">Encara no hi ha materials.</div>
@@ -48,7 +50,7 @@
   </section>
 
   <section class="apartat" id="apartat-2">
-    <h2><span class="n">6.2</span>Paral·lels i meridians, tròpics i cercles polars</h2>
+    <div class="unit-head"><span class="unit-num">6.2</span><h2>Paral·lels i meridians, tròpics i cercles polars</h2></div>
     <p>Les línies imaginàries que ens ajuden a situar-nos al planeta.</p>
     <div class="grid">
       <div class="card aviat">
@@ -61,7 +63,7 @@
   </section>
 
   <section class="apartat" id="apartat-3">
-    <h2><span class="n">6.3</span>Latitud i longitud (GPS)</h2>
+    <div class="unit-head"><span class="unit-num">6.3</span><h2>Latitud i longitud (GPS)</h2></div>
     <p>Les coordenades geogràfiques: com trobar qualsevol punt de la Terra.</p>
     <div class="grid">
       <div class="card aviat">
@@ -74,7 +76,7 @@
   </section>
 
   <section class="apartat" id="apartat-4">
-    <h2><span class="n">6.4</span>Fusos horaris</h2>
+    <div class="unit-head"><span class="unit-num">6.4</span><h2>Fusos horaris</h2></div>
     <p>Per què no és la mateixa hora a tot el món.</p>
     <div class="grid">
       <div class="empty">Encara no hi ha materials.</div>
@@ -82,7 +84,7 @@
   </section>
 
   <section class="apartat" id="apartat-5">
-    <h2><span class="n">6.5</span>Cartografia i mapes</h2>
+    <div class="unit-head"><span class="unit-num">6.5</span><h2>Cartografia i mapes</h2></div>
     <p>Tipus de mapes i les seves parts.</p>
     <div class="grid">
       <div class="empty">Encara no hi ha materials.</div>
@@ -91,6 +93,5 @@
 </main>
 
 <footer>Materials · 1r ESO</footer>
-</div>
 </body>
 </html>

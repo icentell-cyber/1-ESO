@@ -10,9 +10,9 @@ Web de prova per anar penjant materials de 1r d'ESO.
 |---|---|
 | `index.html` | La portada, amb una rajola gran per a cada tema |
 | `temes/` | Una pàgina per tema amb els seus apartats i materials |
-| `estil.css` | Estil «net i modern» comú a totes les pàgines (colors de cada tema a dalt de tot) |
+| `estil.css` | Estil comú a totes les pàgines (colors de cada tema a dalt de tot) |
 | `img/temes/` | Il·lustració de cada tema (fetes amb Canva) |
-| `fonts/` | Lletra de la web (Outfit, llicència OFL) |
+| `fonts/` | Lletres de la web (Fredoka i Nunito, llicència OFL) |
 | `fitxes/` | Fitxes en HTML (es poden imprimir en A4) |
 | `presentacions/` | Presentacions |
 | `documents/` | PDFs i altres documents |
