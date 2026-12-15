@@ -126,10 +126,18 @@ ol.lletres{list-style:lower-alpha}
 .lliurament{background:var(--groc)}
 .lliurament .ic{background:var(--ink)}
 .atencio p{margin:0}
-.lectura li:last-child{break-inside:avoid}
-.exemple-img img{max-height:52mm}
+.full-text{break-before:page;break-inside:avoid;display:flex;flex-direction:column;gap:4mm}
+.full-text .lectura{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm;padding:4mm 5mm;margin:0 -4mm}
+.full-text .lectura .col + .col{border-left:.3mm solid #E3DCCB;padding-left:5mm}
+.full-text .lectura ul{padding-left:4.5mm;margin-bottom:1.5mm}
+.full-text .lectura p,.full-text .lectura li{text-align:left;hyphens:manual}
+.full-text .lectura p,.full-text .lectura li{font-size:10pt;line-height:1.36;margin-bottom:1.6mm}
+.full-text .lectura .intro{font-size:10pt}
+.full-text .lectura h2{font-size:11.5pt;margin:3mm 0 1.2mm}
+.full-text{gap:3mm}
+.exemple-img img{max-height:84mm}
 .final{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
-.seccio{display:flex;align-items:center;gap:3mm;font:700 15pt/1.1 Fredoka,sans-serif;margin:2mm 0 0;padding-bottom:2mm;border-bottom:.6mm dashed var(--a)}
+.seccio{display:flex;align-items:center;gap:3mm;font:700 15pt/1.1 Fredoka,sans-serif;margin:0;padding-bottom:2mm;border-bottom:.6mm dashed var(--a)}
 </style>
 </head>
 <body>
@@ -164,38 +172,33 @@ ol.lletres{list-style:lower-alpha}
       <p>Un cop el tinguis enllestit, fes una <b>fotografia clara</b> del teu mapa mental i penja-la en aquesta tasca de <b>Google Classroom</b>.</p>
     </div>
     </div>
-    <p class="seccio"><span>📖</span> El text: <i>La vida quotidiana dels pobles caçadors</i></p>
-    <article class="lectura">
+    <div class="full-text">
+    <p class="seccio"><span>📖</span> El Paleolític: <i>La vida quotidiana dels pobles caçadors</i></p>
+    <article class="lectura dues-col">
+      <div class="col">
       <p class="intro">Els primers humans van habitar Àfrica, en zones de clima càlid. Però, en estendre's per Europa i Àsia, van haver d'adaptar-se a l'alternança de períodes glacials, de clima molt fred, en els quals el gel cobria, de manera permanent, territoris molt extensos, amb períodes interglacials, de clima més benigne i temperatures més moderades.</p>
       <p>La vida d'homes i dones en un medi tan advers era molt difícil, i la majoria dels seus esforços es van centrar a aconseguir aliments per sobreviure.</p>
 
       <section>
       <h2>L'economia depredadora</h2>
       <p>Els primers humans depenien dels recursos del medi ambient i utilitzaven el que la natura oferia. Per tant, s'alimentaven dels fruits que recol·lectaven i dels animals que pescaven i caçaven, com ara cérvols, rens, bisons, cavalls i mamuts. N'obtenien greix, tendons, pells per abrigar-se, cuir per al calçat i ossos per fabricar instruments.</p>
-      </section>
-
-      <section>
+      </section><section>
       <h2>La vida nòmada</h2>
       <p>El sistema d'alimentació va obligar els grups humans al nomadisme; és a dir, a desplaçar-se contínuament perseguint els animals per tal de caçar-los.</p>
       <p>Durant l'estiu vivien a l'aire lliure, a prop dels rius i en tendes fetes amb pells d'animals o en cabanyes construïdes amb troncs i branques d'arbres. En arribar l'hivern, es refugiaven a l'interior de coves naturals, on consumien les provisions acumulades, preparaven les pells que els servien d'abric i fabricaven armes i estris diversos.</p>
-      </section>
-
-      <section>
+      </section></div>
+      <div class="col"><section>
       <h2>Aportacions tecnològiques i invents</h2>
       <ul>
         <li>Els instruments de pedra es feien mitjançant la tècnica de la talla. Consistia a colpejar una pedra contra una altra per fabricar destrals o bifaces, puntes de fletxa i ganivets. Els trossos despresos en colpejar les pedres (resquills) s'utilitzaven com a fulles, raspadors i rascadors. També es van fer servir l'os i l'asta per fer arpons, hams i agulles.</li>
         <li>El foc, descobert fa uns 1,5 milions d'anys, va ser un dels principals invents, perquè va permetre obtenir claror i escalfor, poder utilitzar l'interior de les coves, espantar els animals salvatges en cas d'atac, cuinar aliments i eixugar pells.</li>
         <li>També va afavorir les relacions socials, ja que el repartiment de les tasques quotidianes es feia a la vora del foc.</li>
       </ul>
-      </section>
-
-      <section>
+      </section><section>
       <h2>La societat tribal</h2>
       <p>La societat paleolítica estava formada per tribus, compostes per diverses persones, de 20 a 30, unides entre elles per llaços familiars.</p>
       <p>Probablement, alguns membres de la tribu van tenir més importància que d'altres, com el guerrer més fort, el bruixot o la curandera. També és probable que el treball es dividís en funció del sexe.</p>
-      </section>
-
-      <section>
+      </section><section>
       <h2>Les creences i la vida espiritual</h2>
       <p>Les creences religioses es desconeixen, però se suposa que van poder tenir tres manifestacions:</p>
       <ul>
@@ -203,9 +206,10 @@ ol.lletres{list-style:lower-alpha}
         <li><b>Els rituals màgics.</b> Buscaven la manera d'influir en les forces de la natura i en els esperits perquè els protegissin dels perills.</li>
         <li><b>El culte als morts.</b> S'enterraven en determinades postures, amb un aixovar funerari integrat per armes, ornaments, amulets i menjar. Això pot indicar la creença en una altra vida després de la mort.</li>
       </ul>
-      </section>
+      </section></div>
     </article>
-    <p class="seccio" style="break-after:avoid"><span>🧠</span> El mapa mental</p>
+    </div>
+    <p class="seccio" style="break-before:page"><span>🧠</span> El mapa mental</p>
     <div class="card">
       <p class="titol-card"><span class="ic">✎</span>Com es fa un mapa mental?</p>
       <div class="esquema" aria-hidden="true">
