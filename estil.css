@@ -42,6 +42,8 @@ h1{font:700 clamp(36px,6vw,60px)/1.02 Fredoka,sans-serif;margin:14px 0 10px;max-
 .h1-sub{white-space:nowrap;opacity:.75;font-size:.62em}
 .hero p{margin:0;max-width:52ch;font-size:18px;opacity:.95}
 .tornar{display:inline-block;margin-bottom:16px;color:#fff;font:600 15px/1 Fredoka,sans-serif;text-decoration:none;background:rgba(0,0,0,.22);padding:9px 14px;border-radius:999px}
+.boto-hero{display:inline-block;margin-top:18px;font:600 16px/1 Fredoka,sans-serif;text-decoration:none;color:var(--ink);background:var(--groc);border:2px solid var(--ink);border-radius:999px;padding:11px 16px;box-shadow:3px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.boto-hero:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
 .tornar:hover{background:rgba(0,0,0,.4)}
 /* petits cercles decoratius a la banda */
 .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}

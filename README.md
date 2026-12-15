@@ -71,3 +71,5 @@ Per afegir-hi una paraula, copia un bloc `<article class="terme"> … </article>
 ```
 
 `data-tema` és el nom del fitxer del tema sense `.html`, i el color (`t1`…`t7`) és el del tema.
+
+L'enunciat de l'activitat de les paraules sagrades és a `fitxes/enunciat-diccionari.html` (dues pàgines A4: es pot imprimir o desar en PDF des del botó de dalt).

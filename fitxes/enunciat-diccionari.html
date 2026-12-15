@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El diccionari de les ciències socials · On i quan?</title>
+<style>
+@font-face{font-family:Fredoka;font-weight:600;src:url(../fonts/fredoka-600.woff2) format("woff2")}
+@font-face{font-family:Fredoka;font-weight:700;src:url(../fonts/fredoka-700.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:400;src:url(../fonts/nunito-400.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:700;src:url(../fonts/nunito-700.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;src:url(../fonts/nunito-800.woff2) format("woff2")}
+:root{--ink:#1E2140;--ink-2:#4A4E6B;--paper:#FBF6EC;--groc:#F9C93A;--a:#4B4FD8;--b:#E2E4FF;--vermell:#D02F4A;--rosa:#FFD9E0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:#E9E3D6;color:var(--ink);font:400 11.5pt/1.5 Nunito,system-ui,sans-serif}
+.bar{max-width:210mm;margin:16px auto;display:flex;justify-content:space-between;padding:0 4px}
+.bar a,.bar button{font:600 14px/1 Fredoka,sans-serif;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:9px 14px;cursor:pointer;text-decoration:none;color:inherit;box-shadow:3px 3px 0 var(--ink)}
+
+.page{position:relative;width:210mm;height:297mm;margin:0 auto 24px;background:var(--paper);overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.15);display:flex;flex-direction:column}
+.cos{padding:9mm 15mm 0;display:flex;flex-direction:column;gap:6mm;flex:1}
+
+/* Capçalera */
+.cap{position:relative;overflow:hidden;background:linear-gradient(120deg,#20236E 0%,var(--a) 75%);color:#fff;padding:12mm 15mm 10mm;display:flex;align-items:center;gap:8mm}
+.cap::before{content:"";position:absolute;width:110mm;height:110mm;border-radius:50%;right:-38mm;top:-52mm;background:rgba(255,255,255,.09)}
+.cap::after{content:"";position:absolute;width:44mm;height:44mm;border-radius:50%;right:62mm;bottom:-30mm;background:rgba(255,255,255,.08)}
+.cap > div{position:relative;flex:1}
+.cap img{position:relative;width:44mm;height:44mm;flex:none;filter:drop-shadow(0 3mm 4mm rgba(0,0,0,.25))}
+.kicker{display:inline-block;font:600 9pt/1 Fredoka,sans-serif;letter-spacing:.12em;text-transform:uppercase;background:var(--groc);color:var(--ink);padding:2mm 3.2mm;border-radius:999px;transform:rotate(-2deg)}
+h1{font:700 28pt/1.02 Fredoka,sans-serif;margin:4mm 0 3mm}
+.cap p{margin:0;font-size:11.5pt;max-width:110mm}
+.cap p b{background:var(--groc);color:var(--ink);padding:0 1.5mm;border-radius:1.5mm;white-space:nowrap}
+
+/* Targetes */
+.card{position:relative;background:#fff;border:.6mm solid var(--ink);border-radius:4.5mm;box-shadow:1.6mm 1.6mm 0 var(--ink);padding:5mm 6mm 5mm}
+.card p{margin:0 0 2.5mm}.card p:last-child{margin-bottom:0}
+h2{display:flex;align-items:center;gap:3mm;font:700 15pt/1.1 Fredoka,sans-serif;margin:0 0 3mm}
+h2 .ic{flex:none;display:grid;place-items:center;width:9mm;height:9mm;border-radius:2.6mm;background:var(--a);color:#fff;border:.5mm solid var(--ink);font-size:11pt}
+.destacat{background:var(--b);border-radius:2mm;padding:0 1.2mm;font-weight:800}
+
+.dues{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.xifra{display:flex;align-items:center;gap:4mm;background:var(--groc);border:.6mm solid var(--ink);border-radius:4.5mm;box-shadow:1.6mm 1.6mm 0 var(--ink);padding:4mm 6mm}
+.xifra .n{font:700 34pt/1 Fredoka,sans-serif}
+.xifra .t{font:700 11.5pt/1.3 Nunito,sans-serif}
+
+/* Llista de passos */
+.passos{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3mm}
+.passos > li{display:flex;gap:3.5mm;align-items:flex-start}
+.check{flex:none;width:6mm;height:6mm;margin-top:.4mm;border:.6mm solid var(--ink);border-radius:1.5mm;background:#fff}
+.passos ul{margin:1.5mm 0 0;padding-left:5mm;color:var(--ink-2)}
+.passos ul li{margin-bottom:1mm}
+
+.exemple{border-collapse:separate;border-spacing:0;width:100%;border:.6mm solid var(--ink);border-radius:3mm;overflow:hidden;font-size:11pt}
+.exemple th{font:600 10pt/1 Fredoka,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-align:left;background:var(--b);padding:2.6mm 3.5mm;border-bottom:.6mm solid var(--ink)}
+.exemple th:first-child,.exemple td:first-child{width:42mm;border-right:.4mm solid var(--ink)}
+.exemple td{padding:2.6mm 3.5mm;height:11mm;vertical-align:top;border-bottom:.3mm dashed #B9B3A3}
+.exemple tr:last-child td{border-bottom:0}
+.exemple .paraula{font:700 12pt/1.2 Fredoka,sans-serif}
+.exemple .mostra{color:var(--ink-2);font-style:italic}
+.tancament{margin:0;padding:0 2mm;text-align:center;font-size:11.5pt;color:var(--ink-2)}
+.nota{margin:2.5mm 0 0;font-size:10pt;color:var(--ink-2)}
+
+/* Opcions */
+.opcio{display:flex;flex-direction:column;gap:2mm}
+.opcio .num{align-self:flex-start;font:600 9pt/1 Fredoka,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--a);padding:1.8mm 3mm;border-radius:999px}
+.opcio h3{margin:0;font:700 13pt/1.15 Fredoka,sans-serif}
+.opcio p{margin:0;color:var(--ink-2)}
+.atencio{margin-top:auto !important;background:var(--rosa);color:var(--ink) !important;border-radius:2.5mm;padding:2mm 3mm;font-size:10.5pt}
+
+.important{background:var(--rosa);border-color:var(--ink)}
+.important h2 .ic{background:var(--vermell)}
+
+.frase{text-align:center;font:700 14pt/1.3 Fredoka,sans-serif;margin:0;padding:1mm 0 0}
+.frase span{background:linear-gradient(transparent 55%,var(--groc) 55%);padding:0 1.5mm}
+
+.peu{display:flex;justify-content:space-between;padding:5mm 15mm 6mm;font-size:9pt;color:var(--ink-2)}
+
+@media print{
+  @page{size:A4;margin:0}
+  body{background:none}
+  .bar{display:none}
+  .page{margin:0;box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+}
+@media screen and (max-width:820px){
+  .page{width:auto;height:auto;margin:0 8px 24px}
+  .cos{padding:20px}
+  .dues{grid-template-columns:1fr}
+  .cap{padding:24px 20px}
+  .cap img{width:110px;height:110px}
+}
+</style>
+</head>
+<body>
+<div class="bar"><a href="../temes/diccionari.html">← Tornar al diccionari</a><button onclick="window.print()">Imprimir o desar en PDF</button></div>
+
+<!-- =========================== PÀGINA 1 =========================== -->
+<section class="page">
+  <header class="cap">
+    <div>
+      <span class="kicker">Les paraules sagrades</span>
+      <h1>El diccionari de les ciències socials</h1>
+      <p>Al final de cada tema elaborarem un diccionari de Ciències Socials amb les paraules i els conceptes més importants que hem treballat a classe: <b>les paraules sagrades!</b></p>
+    </div>
+    <img src="../img/temes/diccionari.png" alt="">
+  </header>
+
+  <div class="cos">
+    <div class="card">
+      <h2><span class="ic">✏️</span>Què són les paraules sagrades?</h2>
+      <p>Les paraules sagrades són un conjunt de termes i conceptes fonamentals de les Ciències Socials que heu de <span class="destacat">conèixer</span>, <span class="destacat">comprendre</span> i <span class="destacat">saber escriure correctament</span>.</p>
+      <p>A cada tema treballarem una nova llista de paraules sagrades que s'afegiran a les anteriors. Aquestes paraules no poden contenir faltes d'ortografia, inclosos els accents, i escriure-les incorrectament comportarà una penalització en la nota de les activitats, treballs i exàmens.</p>
+    </div>
+
+    <div class="xifra">
+      <span class="n">25</span>
+      <span class="t">paraules sagrades a cada tema, que s'afegeixen a les dels temes anteriors. Sense cap falta… ni cap accent oblidat!</span>
+    </div>
+
+    <div class="card">
+      <h2><span class="ic">📅</span>Quan farem el diccionari?</h2>
+      <p>Aquesta activitat es farà un cop hàgim acabat tots els continguts que entren a l'examen i servirà per repassar, consolidar i comprovar que heu entès el vocabulari del tema.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="ic">💡</span>Per què el fem?</h2>
+      <p>Una bona expressió escrita és tan important com el contingut. Saber explicar les nostres idees també implica presentar-les de manera clara, ordenada i amb una ortografia correcta.</p>
+      <p>Per aquest motiu, les faltes d'ortografia en aquestes 25 paraules penalitzaran la nota de les activitats, treballs i exàmens. Els accents també es tindran en compte.</p>
+      <p>A cada tema incorporarem noves paraules sagrades, que s'afegiran a les anteriors. D'aquesta manera, anireu construint un vocabulari cada vegada més ric, precís i rigorós.</p>
+    </div>
+
+    <p class="frase"><span>Perquè escriure correctament també forma part d'aprendre història!</span></p>
+  </div>
+  <div class="peu"><span>On i quan? · L'aula de Socials de 1r</span><span>1 / 2</span></div>
+</section>
+
+<!-- =========================== PÀGINA 2 =========================== -->
+<section class="page">
+  <div class="cos" style="padding-top:11mm;gap:5mm">
+    <div class="card">
+      <h2><span class="ic">✅</span>Què heu de fer?</h2>
+      <ul class="passos">
+        <li><span class="check"></span><div>Escriviu les <span class="destacat">25 paraules sagrades</span>.</div></li>
+        <li><span class="check"></span><div>Al costat de cada una, escriviu una <span class="destacat">definició breu i clara</span>.
+          <ul>
+            <li>Intenteu explicar els conceptes amb les vostres pròpies paraules.</li>
+            <li>No es tracta de copiar definicions, sinó de demostrar que les enteneu!</li>
+          </ul></div></li>
+        <li><span class="check"></span><div>Cuideu la <span class="destacat">presentació</span>, l'<span class="destacat">ordre</span> i l'<span class="destacat">ortografia</span>.</div></li>
+      </ul>
+    </div>
+
+    <div>
+      <h2 style="margin-bottom:4mm"><span class="ic">📍</span>On heu de fer l'activitat?</h2>
+      <div class="dues">
+        <div class="card opcio">
+          <span class="num">Opció 1</span>
+          <h3>Al final dels apunts o del dossier del tema</h3>
+          <p>Després de totes les activitats i explicacions treballades a classe.</p>
+        </div>
+        <div class="card opcio">
+          <span class="num">Opció 2</span>
+          <h3>En un dossier a part amb tot el diccionari</h3>
+          <p class="atencio"><b>Atenció!</b> Tria aquesta opció només si creus que ets capaç de gestionar dos dossiers alhora!</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card important">
+      <h2><span class="ic">!</span>Important</h2>
+      <p>El dia de l'examen haureu d'entregar el <b>dossier complet</b>, amb el <b>diccionari acabat i revisat</b>. Aquesta activitat formarà part de l'avaluació del dossier.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="ic">🔎</span>Com ha de quedar?</h2>
+      <table class="exemple">
+        <tr><th>Paraula sagrada</th><th>Definició amb les meves paraules</th></tr>
+        <tr><td class="paraula">Arqueologia</td><td class="mostra">És la ciència que estudia com vivien les persones del passat a partir de les coses que trobem quan excavem, com eines, ossos o restes de cases.</td></tr>
+      </table>
+      <p class="nota">Fixa't en l'accent de cada paraula abans d'escriure-la: Prehistòria, Neolític, Mesopotàmia…</p>
+    </div>
+
+    <p class="tancament">📚 Recordeu que aquest diccionari també us servirà com a <b>eina d'estudi</b> per preparar l'examen i aprendre a utilitzar amb precisió el vocabulari propi de les Ciències Socials.</p>
+  </div>
+  <div class="peu"><span>On i quan? · L'aula de Socials de 1r</span><span>2 / 2</span></div>
+</section>
+</body>
+</html>
