@@ -1,6 +1,6 @@
-# Materials · 1r ESO
+# On i quan? · Socials de 1r
 
-Web de prova per anar penjant materials de 1r d'ESO.
+L'aula de Socials: web per anar penjant materials de Geografia i Història de 1r d'ESO.
 
 **Web:** https://icentell-cyber.github.io/Prova-per-practicar/
 
