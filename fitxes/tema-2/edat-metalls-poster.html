@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'Edat dels Metalls · Projecte pòster · On i quan?</title>
+<style>
+@font-face{font-family:Poppins;font-weight:600;src:url(../../fonts/poppins-600.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:700;src:url(../../fonts/poppins-700.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:800;src:url(../../fonts/poppins-800.woff2) format("woff2")}
+@font-face{font-family:Rubik;font-weight:400;src:url(../../fonts/rubik-400.woff2) format("woff2")}
+@font-face{font-family:Rubik;font-weight:400;font-style:italic;src:url(../../fonts/rubik-400i.woff2) format("woff2")}
+@font-face{font-family:Rubik;font-weight:500;src:url(../../fonts/rubik-500.woff2) format("woff2")}
+@font-face{font-family:Rubik;font-weight:700;src:url(../../fonts/rubik-700.woff2) format("woff2")}
+:root{--ink:#1B1B1F;--ink-2:#55555F;--vermell:#D9452B;--groc:#FFD43B;--groc-clar:#FFF2B3;--turq:#3DD6C3;--coral:#FF7A5C;--lila:#C9B8FF;--verd:#7BD88F;--blau:#7CC4FF;--paper:#FFFFFF}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:#E9E6DF;color:var(--ink);font:400 10.6pt/1.45 Rubik,system-ui,sans-serif}
+.bar{max-width:210mm;margin:16px auto;display:flex;justify-content:space-between;gap:10px;padding:0 4px}
+.bar a,.bar button{font:700 14px/1 Poppins,sans-serif;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:9px 14px;cursor:pointer;text-decoration:none;color:inherit;box-shadow:3px 3px 0 var(--ink)}
+
+.page{position:relative;width:210mm;height:297mm;margin:0 auto 24px;background:var(--paper);overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.15);display:flex;flex-direction:column}
+.cos{flex:1;padding:6mm 13mm 0;display:flex;flex-direction:column;gap:4.2mm}
+
+/* Sanefa superior i inferior */
+.sanefa{flex:none;height:13mm;background:var(--ink);position:relative;overflow:hidden}
+.sanefa svg{position:absolute;inset:0;width:100%;height:100%}
+.sanefa.baix{height:6mm}
+
+/* Capçalera de la primera pàgina */
+.cap{position:relative;display:flex;background:#fff;border:.6mm solid var(--ink);border-radius:4.5mm;box-shadow:2mm 2mm 0 var(--vermell)}
+.cap .esq{flex:1;padding:5mm 6mm 5mm}
+.cap .dre{width:50mm;flex:none;padding:5mm 5mm;border-left:.6mm dashed var(--ink);position:relative}
+.cap .dre::before,.cap .dre::after{content:"";position:absolute;left:-2.6mm;width:4.6mm;height:4.6mm;border-radius:50%;background:var(--ink)}
+.cap .dre::before{top:-2.6mm}.cap .dre::after{bottom:-2.6mm}
+.kicker{font:700 8.4pt/1 Poppins,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--vermell)}
+.titol{display:flex;align-items:center;gap:4mm;margin:3mm 0 1.5mm}
+.titol svg{flex:none;width:13mm;height:13mm}
+h1{font:800 25pt/1.02 Poppins,sans-serif;margin:0;letter-spacing:-.01em}
+.subt{color:var(--ink-2);font-size:11.5pt}
+.etiq{display:inline-block;font:800 8.6pt/1 Poppins,sans-serif;letter-spacing:.12em;text-transform:uppercase;background:var(--groc);border:.5mm solid var(--ink);border-radius:999px;padding:1.6mm 3mm;transform:rotate(-3deg);box-shadow:.8mm .8mm 0 var(--ink)}
+.compta{display:flex;align-items:center;gap:2.5mm;margin:4mm 0 2mm;font:700 11pt/1 Poppins,sans-serif}
+.compta b{display:grid;place-items:center;width:8.5mm;height:8.5mm;border-radius:50%;background:var(--vermell);color:#fff;font-size:12pt}
+.dre p{margin:0;color:var(--ink-2);font-size:9.6pt;line-height:1.35}
+
+/* Capçalera de pàgines interiors */
+.cap-int{display:flex;justify-content:space-between;align-items:center;padding-top:1mm}
+.cap-int .kicker{font-size:8.6pt}
+
+/* Caixes */
+.caixa{background:#fff;border:.5mm solid var(--ink);border-radius:3.5mm;box-shadow:1.3mm 1.3mm 0 var(--ink);padding:3.6mm 4.5mm}
+.caixa.groga{background:var(--groc-clar)}
+.caixa p{margin:0 0 1.6mm}.caixa p:last-child{margin-bottom:0}
+.vermell{color:var(--vermell);font-weight:700}
+.ib{display:flex;gap:4mm;align-items:center}
+.ib > div{flex:1}
+.ib svg{flex:none}
+
+/* Segell */
+.segell{width:27mm;height:27mm;flex:none}
+
+/* Fitxes d'info */
+.xips{display:grid;grid-template-columns:repeat(3,1fr);gap:3.5mm}
+.xip{display:flex;align-items:center;gap:3mm;background:#fff;border:.5mm solid var(--ink);border-radius:3mm;box-shadow:1.1mm 1.1mm 0 var(--ink);padding:2.6mm 3.5mm}
+.xip .ic{flex:none;display:grid;place-items:center;width:9mm;height:9mm;border-radius:2.4mm;border:.45mm solid var(--ink);font-size:13pt}
+.xip small{display:block;color:var(--ink-2);font-size:8.6pt;line-height:1.1}
+.xip b{font:700 10.6pt/1.15 Poppins,sans-serif}
+
+/* Passos */
+.pas{position:relative;padding-left:15mm}
+.pas::before{content:"";position:absolute;left:5.2mm;top:11mm;bottom:-2mm;border-left:.6mm dashed var(--vermell)}
+.pas.fi::before{display:none}
+.oct{position:absolute;left:0;top:0;width:11.5mm;height:11.5mm;display:grid;place-items:center;font:800 14pt/1 Poppins,sans-serif;background:var(--c,var(--groc));border:0}
+.oct svg{position:absolute;inset:0;width:100%;height:100%}
+.oct span{position:relative;color:var(--ink)}
+.pas-k{font:700 7.8pt/1 Poppins,sans-serif;letter-spacing:.2em;color:var(--vermell);margin:0 0 .8mm;padding-top:.6mm}
+h2{display:inline;font:800 14.5pt/1.25 Poppins,sans-serif;margin:0;background:linear-gradient(transparent 66%,var(--groc) 66%);padding:0 1mm;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.pas > p,.pas > .intro{margin:2.4mm 0 2.4mm}
+.pas ol,.pas ul{margin:1.5mm 0 0;padding-left:6mm}
+.pas li{margin:.8mm 0}
+.pas li::marker{color:var(--vermell);font-weight:700}
+
+/* Llista de monuments */
+.monuments{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:3mm}
+.mon{background:#fff;border:.5mm solid var(--ink);border-radius:3.5mm;box-shadow:1.3mm 1.3mm 0 var(--ink);overflow:hidden}
+.mon h3{display:flex;align-items:center;gap:2.5mm;margin:0;padding:2.4mm 4mm;font:800 11pt/1 Poppins,sans-serif;letter-spacing:.14em;border-bottom:.5mm solid var(--ink)}
+.mon h3 svg{width:9mm;height:9mm}
+.mon.dolmens h3{background:var(--turq)}.mon.menhirs h3{background:var(--coral)}
+.mon ul{list-style:none;margin:0;padding:1.2mm 4mm 2mm}
+.mon li{padding:1.8mm 0;border-bottom:.3mm dashed #CFCAC0}
+.mon li:last-child{border-bottom:0}
+.mon a{font:700 11pt/1.2 Poppins,sans-serif;color:var(--ink);text-decoration:underline;text-decoration-thickness:.4mm;text-underline-offset:.8mm;text-decoration-color:var(--vermell)}
+.mon a::after{content:" ↗";color:var(--vermell);font-size:9pt}
+.mon small{display:block;color:var(--ink-2);font-size:9.2pt;margin-top:.4mm}
+
+/* Taula d'apunts */
+.apunts{width:100%;border-collapse:separate;border-spacing:0;border:.5mm solid var(--ink);border-radius:3mm;overflow:hidden;box-shadow:1.3mm 1.3mm 0 var(--ink);margin-top:2.5mm;background:#fff}
+.apunts th{background:var(--turq);font:700 8.6pt/1 Poppins,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-align:left;padding:2.2mm 3mm;border-bottom:.5mm solid var(--ink)}
+.apunts td{padding:1.3mm 3mm;border-bottom:.3mm solid #E2DED5;vertical-align:top;height:8.4mm}
+.apunts tr:last-child td{border-bottom:0}
+.apunts td:first-child{width:62mm;border-right:.3mm solid #E2DED5;font-size:9.8pt}
+.apunts td:first-child b{font-family:Poppins,sans-serif}
+.apunts .n{display:inline-grid;place-items:center;width:5mm;height:5mm;border-radius:50%;background:var(--ink);color:#fff;font:700 7.5pt/1 Poppins,sans-serif;margin-right:1.6mm;vertical-align:.3mm}
+
+.frase{font-style:italic;background:#fff;border-left:1.2mm solid var(--vermell);padding:1.4mm 3mm;margin:1.4mm 0 2mm;border-radius:0 1.5mm 1.5mm 0}
+
+/* Esquema del pòster */
+.dues-col{display:grid;grid-template-columns:1fr 58mm;gap:5mm;align-items:start}
+.esquema{background:#F1F8F0;border:.5mm solid var(--ink);border-radius:3.5mm;box-shadow:1.3mm 1.3mm 0 var(--ink);padding:3mm;text-align:center}
+.esquema svg{width:100%;height:auto;display:block}
+.esquema b{display:block;font:700 9pt/1.2 Poppins,sans-serif;margin-top:1.5mm}
+.esquema small{color:var(--ink-2);font-size:8.6pt;font-style:italic}
+.exemple-titol{border:.5mm solid var(--ink);border-radius:3mm;background:#fff;text-align:center;padding:2.6mm 3mm;margin:2mm 0;box-shadow:1.1mm 1.1mm 0 var(--ink)}
+.exemple-titol b{display:block;font:800 14pt/1.1 Poppins,sans-serif;letter-spacing:.02em}
+.exemple-titol i{font-size:9.6pt;color:var(--ink-2)}
+.nom-fitxer{display:inline-flex;align-items:center;gap:2mm;font:700 11pt/1 Poppins,sans-serif;background:#fff;border:.5mm solid var(--ink);border-radius:2.5mm;padding:2.4mm 4mm;box-shadow:1.1mm 1.1mm 0 var(--ink);margin:1.5mm 0 1.5mm}
+
+/* Apartats del pòster */
+.apartat{background:#fff;border:.5mm solid var(--ink);border-radius:3.5mm;box-shadow:1.3mm 1.3mm 0 var(--ink);overflow:hidden;break-inside:avoid}
+.apartat .ap-cap{display:flex;align-items:center;gap:3mm;padding:2.2mm 4mm;background:var(--c);border-bottom:.5mm solid var(--ink)}
+.apartat .ap-cap .num{display:grid;place-items:center;width:8mm;height:8mm;border-radius:50%;background:#fff;border:.45mm solid var(--ink);font:800 11pt/1 Poppins,sans-serif}
+.apartat .ap-cap small{display:block;font:700 7.4pt/1 Poppins,sans-serif;letter-spacing:.2em}
+.apartat .ap-cap b{display:block;font:800 11.6pt/1.1 Poppins,sans-serif}
+.apartat .ap-cap .quant{margin-left:auto;font:600 8.6pt/1.1 Poppins,sans-serif;background:#fff;border:.4mm solid var(--ink);border-radius:999px;padding:1.4mm 2.6mm;white-space:nowrap}
+.apartat .ap-cos{padding:2.4mm 4mm 2.6mm}
+.apartat .ap-cos > p{margin:0 0 1.8mm}
+.apartat ul{margin:0 0 1.6mm;padding-left:5mm}.apartat li{margin:.6mm 0}
+.starter{display:block;background:var(--groc-clar);border:.35mm dashed var(--ink);border-radius:2mm;padding:1.6mm 2.8mm;margin-top:1.6mm;font-size:9.8pt}
+.starter b{font-family:Poppins,sans-serif;font-size:8.4pt;letter-spacing:.08em;text-transform:uppercase;margin-right:1.6mm}
+.starter i{color:#3a3a44}
+.sub-dues{display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin:1.6mm 0}
+.sub-tres{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin:1.6mm 0}
+.sub{border:.4mm solid var(--ink);border-radius:2.5mm;padding:2.2mm 3mm;background:#FCFBF8}
+.sub h4{margin:0 0 1mm;font:700 10pt/1.2 Poppins,sans-serif;display:flex;align-items:center;gap:1.6mm}
+.sub p{margin:0;font-size:9.6pt;line-height:1.38}
+.sub ul{margin:0;padding-left:4.5mm;font-size:9.6pt}
+.fitxa-dades{display:grid;grid-template-columns:repeat(4,1fr);gap:2.4mm;margin:1.6mm 0}
+.fitxa-dades span{display:block;text-align:center;font:700 9.6pt/1.15 Poppins,sans-serif;background:#fff;border:.4mm solid var(--ink);border-radius:2.4mm;padding:2.4mm 1.5mm;box-shadow:.8mm .8mm 0 var(--c)}
+.pastilla{display:inline-block;font:800 7.6pt/1 Poppins,sans-serif;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:#fff;border-radius:1.2mm;padding:1.1mm 2mm;margin-right:1.6mm;vertical-align:.2mm}
+
+/* Errors habituals */
+.errors{display:grid;grid-template-columns:1fr 1fr;gap:2.6mm;margin-top:2.6mm}
+.error{display:flex;gap:2.6mm;align-items:flex-start;background:#fff;border:.45mm solid var(--ink);border-radius:2.6mm;padding:2.2mm 3mm;box-shadow:1mm 1mm 0 var(--ink)}
+.error .x{flex:none;display:grid;place-items:center;width:6.5mm;height:6.5mm;border-radius:50%;background:var(--coral);border:.4mm solid var(--ink);font:800 9pt/1 Poppins,sans-serif}
+.error p{margin:0;font-size:9.6pt;line-height:1.35}
+.errors.tres{grid-template-columns:repeat(3,1fr);gap:2.2mm}
+.errors.tres .error{padding:1.8mm 2.4mm;gap:2mm}
+.errors.tres .error p{font-size:9pt;line-height:1.3}
+.error p b{font-family:Poppins,sans-serif}
+
+/* Revisió i checklist */
+.revisio{width:100%;border-collapse:separate;border-spacing:0 1.4mm;margin-top:1mm}
+.revisio td{background:#fff;border-top:.4mm solid var(--ink);border-bottom:.4mm solid var(--ink);padding:1.8mm 3mm;font-size:10pt}
+.revisio td:first-child{border-left:.4mm solid var(--ink);border-radius:2mm 0 0 2mm;width:9mm;text-align:center;background:var(--lila);font:800 10pt/1 Poppins,sans-serif}
+.revisio td:nth-child(2){width:34mm;font:700 10pt/1.2 Poppins,sans-serif}
+.revisio td:last-child{border-right:.4mm solid var(--ink);border-radius:0 2mm 2mm 0}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:2mm 4mm;margin-top:2.4mm}
+.checklist div{display:flex;gap:2.4mm;align-items:flex-start;background:#fff;border:.4mm solid var(--ink);border-radius:2.2mm;padding:1.9mm 2.8mm;font-size:9.8pt;line-height:1.3}
+.checklist i{flex:none;width:4.4mm;height:4.4mm;border:.45mm solid var(--ink);border-radius:1mm;margin-top:.2mm}
+.sort{display:flex;justify-content:center;align-items:center;gap:4mm;font:800 15pt/1 Poppins,sans-serif;color:var(--vermell);margin-top:2mm}
+.sort svg{width:12mm;height:12mm}
+
+.peu{flex:none;display:flex;justify-content:space-between;padding:3mm 13mm 3mm;font-size:8.4pt;color:var(--ink-2)}
+
+@media print{
+  @page{size:A4;margin:0}
+  body{background:none}
+  .bar{display:none}
+  .page{margin:0;box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+}
+@media screen and (max-width:820px){
+  .page{width:auto;height:auto;margin:0 6px 24px}
+  .cap{flex-direction:column}.cap .dre{width:auto;border-left:0;border-top:.6mm dashed var(--ink)}
+  .dues-col,.monuments,.errors,.checklist,.sub-dues,.sub-tres,.xips,.fitxa-dades{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="bar"><a href="../../temes/prehistoria.html#activitats">← Tornar al tema</a><button onclick="window.print()">Imprimir o desar en PDF</button></div>
+
+<!-- Sanefa reutilitzable -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <pattern id="ziga" width="24" height="52" patternUnits="userSpaceOnUse">
+      <path d="M0 12 L6 6 L12 12 L18 6 L24 12" fill="none" stroke="#FFD43B" stroke-width="2.6" stroke-linejoin="round"/>
+      <circle cx="6" cy="24" r="2" fill="#FF7A5C"/><circle cx="18" cy="24" r="2" fill="#FF7A5C"/>
+      <rect x="4" y="34" width="2.4" height="9" rx="1" fill="#3DD6C3"/><rect x="10" y="34" width="2.4" height="9" rx="1" fill="#3DD6C3"/><rect x="16" y="34" width="2.4" height="9" rx="1" fill="#3DD6C3"/>
+    </pattern>
+    <pattern id="zigb" width="24" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 15 L6 9 L12 15 L18 9 L24 15" fill="none" stroke="#FFD43B" stroke-width="2.6" stroke-linejoin="round"/>
+    </pattern>
+    <symbol id="dolmen" viewBox="0 0 48 40"><rect x="4" y="30" width="40" height="5" rx="2.5" fill="#7BD88F" stroke="#1B1B1F" stroke-width="2"/><rect x="11" y="15" width="7" height="16" rx="1.5" fill="#B7B2AA" stroke="#1B1B1F" stroke-width="2"/><rect x="30" y="15" width="7" height="16" rx="1.5" fill="#B7B2AA" stroke="#1B1B1F" stroke-width="2"/><path d="M6 15 Q8 7 24 7 Q40 7 42 14 Q40 17 24 17 Q8 17 6 15Z" fill="#D4CFC7" stroke="#1B1B1F" stroke-width="2"/><path d="M13 10 H26" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="menhir" viewBox="0 0 48 40"><rect x="8" y="31" width="32" height="5" rx="2.5" fill="#7BD88F" stroke="#1B1B1F" stroke-width="2"/><path d="M18 32 V11 Q18 3 24 3 Q31 3 31 12 V32Z" fill="#B7B2AA" stroke="#1B1B1F" stroke-width="2"/><circle cx="26" cy="17" r="1.1" fill="#6c675f"/><circle cx="23" cy="24" r="1.1" fill="#6c675f"/></symbol>
+    <symbol id="octa" viewBox="0 0 40 40"><path d="M12 2 H28 L38 12 V28 L28 38 H12 L2 28 V12 Z" fill="currentColor" stroke="#1B1B1F" stroke-width="3" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============================== PÀGINA 1 ============================== -->
+<section class="page">
+  <div class="sanefa"><svg><rect width="100%" height="100%" fill="url(#ziga)"/></svg></div>
+  <div class="cos">
+    <header class="cap">
+      <div class="esq">
+        <div class="kicker">Ciències socials · 1r d'ESO · Prehistòria</div>
+        <div class="titol">
+          <svg viewBox="0 0 48 40"><use href="#dolmen"/></svg>
+          <h1>L'Edat dels Metalls</h1>
+        </div>
+        <div class="subt">Projecte pòster: un monument megalític</div>
+      </div>
+      <div class="dre">
+        <span class="etiq">A Canva</span>
+        <div class="compta"><b>7</b> passos</div>
+        <p>Segueix els passos en ordre. No passis al següent fins que hagis acabat l'anterior.</p>
+      </div>
+    </header>
+
+    <div class="caixa groga ib">
+      <div>
+        <p><span class="vermell">La teva missió.</span> Crearàs un <b>pòster el més visual possible</b> sobre <b>un monument megalític</b>: un dolmen o un menhir.</p>
+        <p>A través d'aquest monument, explicaràs què és el <b>megalitisme</b> i quins <b>grans canvis</b> es van produir durant l'<b>edat dels metalls</b>.</p>
+      </div>
+      <svg class="segell" viewBox="0 0 100 100" aria-hidden="true">
+        <defs><path id="cercle" d="M50 50 m-36 0 a36 36 0 1 1 72 0 a36 36 0 1 1 -72 0"/></defs>
+        <circle cx="50" cy="50" r="46" fill="none" stroke="#D9452B" stroke-width="2.6"/>
+        <circle cx="50" cy="50" r="29" fill="none" stroke="#D9452B" stroke-width="1.6"/>
+        <text font-family="Poppins" font-weight="800" font-size="9.4" letter-spacing="1.6" fill="#D9452B"><textPath href="#cercle">MEGALITISME · EDAT DELS METALLS ·</textPath></text>
+        <g transform="translate(32 36) scale(.75)" fill="none"><use href="#dolmen" width="48" height="40"/></g>
+      </svg>
+    </div>
+
+    <div class="xips">
+      <div class="xip"><span class="ic" style="background:var(--turq)">🧑</span><div><small>El treball és</small><b>Individual</b></div></div>
+      <div class="xip"><span class="ic" style="background:var(--lila)">🎨</span><div><small>Es fa amb</small><b>Canva</b></div></div>
+      <div class="xip"><span class="ic" style="background:var(--coral)">⏱️</span><div><small>Disposes de</small><b>2 sessions de classe</b></div></div>
+    </div>
+
+    <div class="pas">
+      <span class="oct" style="color:var(--turq)"><svg><use href="#octa"/></svg><span>✓</span></span>
+      <p class="pas-k">ABANS DE COMENÇAR</p>
+      <h2>Organitza't el temps</h2>
+      <p class="intro">Aquest és el ritme recomanat. Si acabes abans, revisa i millora el pòster.</p>
+      <div class="sub-dues">
+        <div class="sub"><h4>📅 Sessió 1</h4><ul><li><b>Pas 1:</b> tria el monument.</li><li><b>Pas 2:</b> llegeix el web i omple la taula d'apunts.</li><li><b>Pas 3:</b> obre el pòster a Canva.</li><li><b>Pas 4:</b> posa-hi el títol i la fotografia.</li></ul></div>
+        <div class="sub"><h4>📅 Sessió 2</h4><ul><li><b>Pas 5:</b> escriu els sis apartats.</li><li><b>Pas 6:</b> ajusta la presentació.</li><li><b>Pas 7:</b> fes la comprovació final i entrega'l.</li></ul></div>
+      </div>
+    </div>
+
+    <div class="pas fi">
+      <span class="oct" style="color:var(--lila)"><svg><use href="#octa"/></svg><span>Aa</span></span>
+      <p class="pas-k">VOCABULARI</p>
+      <h2>Paraules que has de fer servir</h2>
+      <div class="sub-dues" style="margin-top:2.6mm">
+        <div class="sub"><h4>Megàlit · megalitisme</h4><p>Un <b>megàlit</b> és una construcció feta amb pedres molt grans. El <b>megalitisme</b> és el fenomen de construir aquests monuments.</p></div>
+        <div class="sub"><h4>Metal·lúrgia</h4><p>Tècnica d'obtenir els metalls i treballar-los per fabricar eines, armes i objectes.</p></div>
+        <div class="sub"><h4><svg width="22" height="18"><use href="#menhir"/></svg> Menhir</h4><p>Una gran pedra clavada verticalment a terra.</p></div>
+        <div class="sub"><h4><svg width="22" height="18"><use href="#dolmen"/></svg> Dolmen</h4><p>Una cambra feta amb grans pedres verticals cobertes per altres d'horitzontals. S'utilitzava com a enterrament col·lectiu.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="peu"><span>L'Edat dels Metalls · Pòster d'un monument megalític</span><span>pàg. 1</span></div>
+  <div class="sanefa baix"><svg><rect width="100%" height="100%" fill="url(#zigb)"/></svg></div>
+</section>
+
+<!-- ============================== PÀGINA 2 ============================== -->
+<section class="page">
+  <div class="sanefa baix"><svg><rect width="100%" height="100%" fill="url(#zigb)"/></svg></div>
+  <div class="cos">
+    <div class="cap-int"><span class="kicker">L'Edat dels Metalls · Pàgina 2</span><span class="etiq">Sessió 1</span></div>
+
+    <div class="pas">
+      <span class="oct" style="color:var(--groc)"><svg><use href="#octa"/></svg><span>1</span></span>
+      <p class="pas-k">PAS 1</p>
+      <h2>Tria un menhir o un dolmen</h2>
+      <p class="intro">Escull <b>un sol monument</b> d'aquesta llista. <b>Prem sobre el nom</b> per obrir-ne la informació. Quan l'hagis triat, treballa <b>amb aquest mateix monument</b> durant tota l'activitat: no en barregis dos!</p>
+      <div class="monuments">
+        <div class="mon dolmens">
+          <h3><svg><use href="#dolmen"/></svg>DOLMENS</h3>
+          <ul>
+            <li><a href="https://patrimoni.gencat.cat/ca/coleccio/cova-den-daina">Cova d'en Daina</a><small>📍 Romanyà de la Selva, Catalunya</small></li>
+            <li><a href="https://www.dacoruna.gal/patrimonio/dolmen-dombate/el-dolmen-dombate-catalan/">Dombate</a><small>📍 Cabana de Bergantiños, Galícia</small></li>
+            <li><a href="https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/2585.html">Menga</a><small>📍 Antequera, Andalusia</small></li>
+            <li><a href="https://heritageireland.ie/unguided-sites/poulnabrone-portal-tomb/">Poulnabrone</a><small>📍 El Burren, Irlanda</small></li>
+          </ul>
+        </div>
+        <div class="mon menhirs">
+          <h3><svg><use href="#menhir"/></svg>MENHIRS</h3>
+          <ul>
+            <li><a href="https://www.plouarzel.fr/menhir-de-kerloas.html">Kerloas</a><small>📍 Plouarzel, Bretanya, França</small></li>
+            <li><a href="https://www.saint-malo-tourisme.com/nos-tresors-preserves/dol-de-bretagne-la-cite-rayonnante/le-menhir-du-champ-dolent/">Champ-Dolent</a><small>📍 Dol-de-Bretagne, França</small></li>
+            <li><a href="https://www.site-megalithique-locmariaquer.fr/decouvrir/le-grand-menhir-brise">Grand Menhir Brisé</a><small>📍 Locmariaquer, Bretanya, França</small></li>
+            <li><a href="https://www.visitportugal.com/es/NR/exeres/D3952C82-09FD-499A-9D5F-72B6E981EF74">Menhir dels Almendres</a><small>📍 Évora, Portugal</small></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="pas fi">
+      <span class="oct" style="color:var(--turq)"><svg><use href="#octa"/></svg><span>2</span></span>
+      <p class="pas-k">PAS 2</p>
+      <h2>Llegeix el web i pren apunts</h2>
+      <p class="intro">Abans de dissenyar res, <b>llegeix el web</b> del teu monument i <b>omple aquesta taula</b> a la llibreta o en un full. Escriu <b>paraules clau</b>, no frases copiades. Aquestes dades són la base del pòster!</p>
+      <table class="apunts">
+        <tr><th>Què he de buscar</th><th>El que he trobat</th></tr>
+        <tr><td><span class="n">1</span><b>Nom</b> complet</td><td></td></tr>
+        <tr><td><span class="n">2</span><b>Lloc:</b> població o zona i país</td><td></td></tr>
+        <tr><td><span class="n">3</span><b>Tipus:</b> menhir o dolmen</td><td></td></tr>
+        <tr><td><span class="n">4</span><b>Època</b> o datació aproximada</td><td></td></tr>
+        <tr><td><span class="n">5</span><b>Forma</b> i disposició de les pedres</td><td></td></tr>
+        <tr><td><span class="n">6</span><b>Funció</b> coneguda o possibles interpretacions</td><td></td></tr>
+        <tr><td><span class="n">7</span><b>Una característica destacada:</b> dimensions, material, restes trobades o estat de conservació</td><td></td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="peu"><span>L'Edat dels Metalls · Pòster d'un monument megalític</span><span>pàg. 2</span></div>
+  <div class="sanefa baix"><svg><rect width="100%" height="100%" fill="url(#zigb)"/></svg></div>
+</section>
+
+<!-- ============================== PÀGINA 3 ============================== -->
+<section class="page">
+  <div class="sanefa baix"><svg><rect width="100%" height="100%" fill="url(#zigb)"/></svg></div>
+  <div class="cos">
+    <div class="cap-int"><span class="kicker">L'Edat dels Metalls · Pàgina 3</span><span class="etiq">Sessió 1</span></div>
+    <div class="caixa groga" >
+        <p><span class="vermell">💡 Recorda (pas 2)!</span> Utilitza només les dades que apareixen a la font. Si alguna informació no hi consta, no te la inventis. Escriu:</p>
+        <p class="frase">«La font consultada no ho especifica.»</p>
+        <p>Quan el web presenti una <b>possible</b> explicació, conserva aquesta idea de possibilitat. Per exemple:</p>
+        <p class="frase">«Es pensa que podria haver servit per…»</p>
+      </div>
+
+    <div class="pas">
+      <span class="oct" style="color:var(--coral)"><svg><use href="#octa"/></svg><span>3</span></span>
+      <p class="pas-k">PAS 3</p>
+      <h2>Obre un pòster a Canva</h2>
+      <ol>
+        <li>A Canva, crea un disseny nou de tipus <b>pòster</b> en vertical.</li>
+        <li>Canvia el <b>nom del document</b> amb aquest format:</li>
+      </ol>
+      <div class="nom-fitxer">✏️ Nom del monument – Nom i cognoms</div>
+      <p style="margin:0"><span class="vermell">Per exemple:</span> <i>Cova d'en Daina – Martina Soler</i></p>
+    </div>
+
+    <div class="pas fi">
+      <span class="oct" style="color:var(--lila)"><svg><use href="#octa"/></svg><span>4</span></span>
+      <p class="pas-k">PAS 4</p>
+      <h2>Escriu el títol i posa la fotografia</h2>
+      <div class="dues-col" style="margin-top:2.6mm">
+        <div>
+          <p style="margin:0">El <b>títol principal</b> ha de ser el <b>nom del monument</b>. A sota, escriu aquest <b>subtítol</b> exactament així:</p>
+          <div class="exemple-titol"><b>LA COVA D'EN DAINA</b><i>Un monument per descobrir el megalitisme i l'edat dels metalls</i></div>
+          <p style="margin:2.6mm 0 1mm"><b>Després, la fotografia:</b></p>
+          <ol style="margin-top:0">
+            <li><b>Busca una fotografia</b> del monument triat. Ha de ser prou gran perquè s'hi vegi com són i com es disposen les pedres.</li>
+            <li><b>Comprova</b> que és exactament el teu monument: compara-la amb la del web del pas 1.</li>
+            <li><b>Col·loca-la</b> al centre del pòster, ben gran.</li>
+            <li><b>Deixa espai</b> al voltant per als sis apartats del pas 5.</li>
+          </ol>
+          <div class="caixa" style="margin-top:3mm;padding:2.6mm 3.6mm">
+            <p style="font-size:9.8pt"><b>👀 Fixa't en l'esquema:</b> el títol a dalt, la foto al centre, els sis apartats al voltant (amb els mateixos números i colors que trobaràs al pas 5) i l'eslògan a baix de tot.</p>
+          </div>
+        </div>
+        <div class="esquema">
+          <svg viewBox="0 0 200 270" font-family="Poppins" aria-label="Esquema del pòster">
+            <rect x="4" y="4" width="192" height="262" rx="10" fill="#fff" stroke="#1B1B1F" stroke-width="3"/>
+            <rect x="20" y="16" width="160" height="20" rx="4" fill="#1B1B1F"/><text x="100" y="30" text-anchor="middle" fill="#fff" font-size="10" font-weight="800">TÍTOL: NOM DEL MONUMENT</text>
+            <rect x="45" y="41" width="110" height="5" rx="2.5" fill="#ccc"/><text x="100" y="54" text-anchor="middle" fill="#777" font-size="6.5" font-style="italic">subtítol</text>
+            <g stroke="#1B1B1F" stroke-width="1.8">
+              <rect x="14" y="60" width="82" height="32" rx="5" fill="#FFD9CF"/><rect x="104" y="60" width="82" height="32" rx="5" fill="#D6F6F1"/>
+              <rect x="14" y="98" width="38" height="86" rx="5" fill="#FFF2B3"/><rect x="148" y="98" width="38" height="86" rx="5" fill="#E7DFFF"/>
+              <rect x="58" y="98" width="84" height="74" rx="5" fill="#BFE3FF"/>
+              <rect x="14" y="192" width="82" height="34" rx="5" fill="#D7F3DC"/><rect x="104" y="192" width="82" height="34" rx="5" fill="#FFD6DA"/>
+            </g>
+            <g transform="translate(76 120) scale(1)"><use href="#dolmen" width="48" height="40"/></g>
+            <text x="100" y="182" text-anchor="middle" font-size="7" font-weight="800">FOTOGRAFIA</text>
+            <g font-size="9" font-weight="800">
+              <circle cx="24" cy="70" r="6.5" fill="#FF7A5C" stroke="#1B1B1F" stroke-width="1.4"/><text x="24" y="73.3" text-anchor="middle">1</text>
+              <circle cx="114" cy="70" r="6.5" fill="#3DD6C3" stroke="#1B1B1F" stroke-width="1.4"/><text x="114" y="73.3" text-anchor="middle">2</text>
+              <circle cx="24" cy="108" r="6.5" fill="#FFD43B" stroke="#1B1B1F" stroke-width="1.4"/><text x="24" y="111.3" text-anchor="middle">3</text>
+              <circle cx="158" cy="108" r="6.5" fill="#C9B8FF" stroke="#1B1B1F" stroke-width="1.4"/><text x="158" y="111.3" text-anchor="middle">4</text>
+              <circle cx="24" cy="202" r="6.5" fill="#7BD88F" stroke="#1B1B1F" stroke-width="1.4"/><text x="24" y="205.3" text-anchor="middle">5</text>
+              <circle cx="114" cy="202" r="6.5" fill="#FF8A95" stroke="#1B1B1F" stroke-width="1.4"/><text x="114" y="205.3" text-anchor="middle">6</text>
+            </g>
+            <rect x="14" y="234" width="172" height="16" rx="4" fill="#D9452B" stroke="#1B1B1F" stroke-width="1.6"/><text x="100" y="245" text-anchor="middle" fill="#fff" font-size="7.5" font-weight="800">ESLÒGAN FINAL</text>
+            <text x="100" y="260" text-anchor="middle" fill="#777" font-size="6">nom i cognoms · fonts consultades</text>
+          </svg>
+          <b>Una idea de distribució</b>
+          <small>Pots organitzar-ho a la teva manera!</small>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="peu"><span>L'Edat dels Metalls · Pòster d'un monument megalític</span><span>pàg. 3</span></div>
+  <div class="sanefa baix"><svg><rect width="100%" height="100%" fill="url(#zigb)"/></svg></div>
+</section>
+
+<!-- ============================== PÀGINA 4 ============================== -->
+<section class="page">
+  <div class="sanefa baix"><svg><rect width="100%" height="100%" fill="url(#zigb)"/></svg></div>
+  <div class="cos">
+    <div class="cap-int"><span class="kicker">L'Edat dels Metalls · Pàgina 4</span><span class="etiq">Sessió 2</span></div>
+
+    <div class="pas fi">
+      <span class="oct" style="color:var(--verd)"><svg><use href="#octa"/></svg><span>5</span></span>
+      <p class="pas-k">PAS 5</p>
+      <h2>Escriu els sis apartats al voltant de la foto</h2>
+      <p class="intro">Fes <b>un requadre per a cada apartat</b>, amb el seu número i el seu títol. A cada apartat t'indiquem <b>què</b> has d'escriure, <b>quant</b> i <b>com pots començar</b>. Escriu amb les teves paraules: no copiïs paràgrafs del web!</p>
+    </div>
+
+    <div class="apartat" style="--c:#FFD9CF">
+      <div class="ap-cap"><span class="num">1</span><div><small>APARTAT 1</small><b>Coneix el monument</b></div><span class="quant">Fitxa · 4 dades</span></div>
+      <div class="ap-cos">
+        <p>Fes una <b>petita fitxa</b> amb aquestes quatre dades de la teva taula d'apunts (no cal fer frases):</p>
+        <div class="fitxa-dades" style="--c:var(--coral)"><span>Nom</span><span>Localització</span><span>Tipus de monument</span><span>Època o datació aproximada</span></div>
+      </div>
+    </div>
+
+    <div class="apartat" style="--c:#D6F6F1">
+      <div class="ap-cap"><span class="num">2</span><div><small>APARTAT 2</small><b>Com és i per a què servia?</b></div><span class="quant">3–4 frases + 2 etiquetes</span></div>
+      <div class="ap-cos">
+        <p><span class="pastilla">Primer</span>Descriu-ne la <b>forma</b> en <b>dues frases breus</b>.</p>
+        <div class="sub-dues">
+          <div class="sub"><h4><svg width="22" height="18"><use href="#menhir"/></svg> Si has triat un menhir</h4><ul><li>És una sola pedra o ara està trencat?</li><li>Com estava o està col·locat?</li><li>Què destaca de la seva forma o mida?</li></ul></div>
+          <div class="sub"><h4><svg width="22" height="18"><use href="#dolmen"/></svg> Si has triat un dolmen</h4><ul><li>Com estan disposades les pedres?</li><li>Com és l'espai interior?</li><li>Conserva la coberta, el corredor o altres elements?</li></ul></div>
+        </div>
+        <p><span class="pastilla">Després</span>Explica'n la <b>funció</b> en una o dues frases. Si no se sap amb seguretat, indica-ho.</p>
+        <p><span class="pastilla">Finalment</span>Afegeix <b>dues etiquetes</b> amb fletxes a la fotografia, que assenyalin elements que s'hi vegin (per exemple, en un dolmen: <i>llosa de coberta</i> o <i>pedres verticals</i>).</p>
+        <span class="starter"><b>Pots començar així:</b><i>«El … és un … format per… Les pedres… Es pensa que podria haver servit per…»</i></span>
+      </div>
+    </div>
+
+    <div class="apartat" style="--c:#FFF2B3">
+      <div class="ap-cap"><span class="num">3</span><div><small>APARTAT 3</small><b>Què va canviar amb els metalls?</b></div><span class="quant">3 frases</span></div>
+      <div class="ap-cos">
+        <p>Consulta els <b>apunts</b> i la <b>presentació</b>. Escriu <b>una frase per a cada punt</b>:</p>
+        <ul><li>Què és la <b>metal·lúrgia</b>.</li><li>Per què el treball dels metalls va ser <b>important</b>.</li><li>Quins <b>tres metalls</b> donen nom a les etapes del període, en ordre.</li></ul>
+        <span class="starter"><b>Pots començar així:</b><i>«La metal·lúrgia és… Va ser important perquè… Les tres etapes són…»</i></span>
+      </div>
+    </div>
+  </div>
+  <div class="peu"><span>L'Edat dels Metalls · Pòster d'un monument megalític</span><span>pàg. 4</span></div>
+  <div class="sanefa baix"><svg><rect width="100%" height="100%" fill="url(#zigb)"/></svg></div>
+</section>
+
+<!-- ============================== PÀGINA 5 ============================== -->
+<section class="page">
+  <div class="sanefa baix"><svg><rect width="100%" height="100%" fill="url(#zigb)"/></svg></div>
+  <div class="cos">
+    <div class="cap-int"><span class="kicker">L'Edat dels Metalls · Pàgina 5</span><span class="etiq">Sessió 2</span></div>
+
+    <div class="apartat" style="--c:#E7DFFF">
+      <div class="ap-cap"><span class="num">4</span><div><small>APARTAT 4</small><b>Com van millorar el treball i el transport?</b></div><span class="quant">2 frases + 2 icones</span></div>
+      <div class="ap-cos">
+        <p>Explica <b>dos invents</b> treballats a classe, <b>una frase per a cadascun</b>. Acompanya cada frase amb una <b>icona petita</b>.</p>
+        <div class="sub-dues">
+          <div class="sub"><h4>☸️ La roda</h4><p>Per a què servia i com facilitava el <b>transport</b>.</p></div>
+          <div class="sub"><h4>🌾 L'arada</h4><p>Per a què servia i com facilitava el <b>treball agrícola</b>.</p></div>
+        </div>
+        <span class="starter"><b>Pots començar així:</b><i>«La roda servia per… i va permetre… / L'arada servia per… i va permetre…»</i></span>
+      </div>
+    </div>
+
+    <div class="apartat" style="--c:#D7F3DC">
+      <div class="ap-cap"><span class="num">5</span><div><small>APARTAT 5</small><b>Com van canviar els poblats i la societat?</b></div><span class="quant">3 subtítols · 1–2 frases cada un</span></div>
+      <div class="ap-cos">
+        <p>Fes <b>tres blocs</b>, cadascun amb un <b>petit subtítol</b>. Consulta els apunts per completar-los.</p>
+        <div class="sub-tres">
+          <div class="sub"><h4>🏘️ Els poblats</h4><p>Què eren els poblats fortificats, per a què servien les muralles i com alguns poblats van créixer.</p></div>
+          <div class="sub"><h4>🔁 El comerç</h4><p>Com es van desenvolupar els intercanvis de productes entre comunitats.</p></div>
+          <div class="sub"><h4>👥 La societat</h4><p>Com es van diversificar les feines i com l'organització social es va fer més complexa.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="apartat" style="--c:#FFD6DA">
+      <div class="ap-cap"><span class="num">6</span><div><small>APARTAT 6</small><b>Per què l'hem de conservar?</b></div><span class="quant">1–2 frases + 2 accions + eslògan</span></div>
+      <div class="ap-cos">
+        <ul>
+          <li>Explica en una o dues frases per què és important <b>conservar</b> aquest monument.</li>
+          <li>Proposa <b>dues accions</b> concretes per protegir-lo.</li>
+          <li>Acaba el pòster amb un <b>eslògan</b> breu que destaqui (inventa'l tu!).</li>
+        </ul>
+        <span class="starter"><b>Pots començar així:</b><i>«És important conservar-lo perquè… Per protegir-lo podríem… i…»</i></span>
+      </div>
+    </div>
+
+    <div class="caixa groga ib">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L25 14 L37 15 L28 23 L31 35 L20 29 L9 35 L12 23 L3 15 L15 14 Z" fill="#FFD43B" stroke="#1B1B1F" stroke-width="2.4" stroke-linejoin="round"/></svg>
+      <div><p><span class="vermell">No te n'oblidis!</span> Escriu el teu <b>nom i cognoms</b> i les <b>fonts</b> que has consultat (l'adreça del web) en un racó del pòster.</p></div>
+    </div>
+
+    <div class="pas fi">
+      <span class="oct" style="color:var(--coral)"><svg><use href="#octa"/></svg><span>!</span></span>
+      <p class="pas-k">ATENCIÓ</p>
+      <h2>Errors habituals que has d'evitar</h2>
+      <div class="errors tres">
+        <div class="error"><span class="x">✗</span><p><b>Copiar paràgrafs del web.</b> Llegeix, entén-ho i escriu-ho amb les teves paraules.</p></div>
+        <div class="error"><span class="x">✗</span><p><b>Barrejar dos monuments.</b> La foto, les dades i les etiquetes han de ser del mateix.</p></div>
+        <div class="error"><span class="x">✗</span><p><b>Inventar dades o dates.</b> Si la font no ho diu, escriu que no ho especifica.</p></div>
+        <div class="error"><span class="x">✗</span><p><b>Parlar només del monument.</b> Els apartats 3, 4 i 5 tracten de l'edat dels metalls.</p></div>
+        <div class="error"><span class="x">✗</span><p><b>Lletra massa petita o massa text.</b> Frases curtes, ben separades i fàcils de llegir.</p></div>
+        <div class="error"><span class="x">✗</span><p><b>Oblidar el nom i les fonts.</b> Sense això, el pòster no està acabat.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="peu"><span>L'Edat dels Metalls · Pòster d'un monument megalític</span><span>pàg. 5</span></div>
+  <div class="sanefa baix"><svg><rect width="100%" height="100%" fill="url(#zigb)"/></svg></div>
+</section>
+
+<!-- ============================== PÀGINA 6 ============================== -->
+<section class="page">
+  <div class="sanefa baix"><svg><rect width="100%" height="100%" fill="url(#zigb)"/></svg></div>
+  <div class="cos">
+    <div class="cap-int"><span class="kicker">L'Edat dels Metalls · Pàgina 6</span><span class="etiq">Sessió 2</span></div>
+
+    <div class="pas">
+      <span class="oct" style="color:var(--blau)"><svg><use href="#octa"/></svg><span>6</span></span>
+      <p class="pas-k">PAS 6</p>
+      <h2>Abans d'acabar… ajusta la presentació</h2>
+      <p class="intro">Revisa aquests elements, <b>en aquest ordre</b>:</p>
+      <table class="revisio">
+        <tr><td>1</td><td>Títol</td><td>El nom del monument es veu de seguida?</td></tr>
+        <tr><td>2</td><td>Fotografia</td><td>És clara i té una mida destacada?</td></tr>
+        <tr><td>3</td><td>Etiquetes</td><td>Assenyalen correctament els elements?</td></tr>
+        <tr><td>4</td><td>Apartats</td><td>Es distingeixen entre ells?</td></tr>
+        <tr><td>5</td><td>Textos</td><td>Es poden llegir fàcilment?</td></tr>
+        <tr><td>6</td><td>Distribució</td><td>Hi ha espai entre els elements?</td></tr>
+        <tr><td>7</td><td>Conservació</td><td>L'eslògan final destaca?</td></tr>
+      </table>
+    </div>
+
+    <div class="pas fi">
+      <span class="oct" style="color:var(--coral)"><svg><use href="#octa"/></svg><span>7</span></span>
+      <p class="pas-k">PAS 7</p>
+      <h2>Fes la comprovació final</h2>
+      <p class="intro">Marca cada casella quan ho hagis fet. Si en falta alguna, encara no has acabat!</p>
+      <div class="checklist">
+        <div><i></i>He treballat un únic menhir o dolmen concret.</div>
+        <div><i></i>He explicat la metal·lúrgia i els tres metalls.</div>
+        <div><i></i>El seu nom és el títol principal.</div>
+        <div><i></i>He explicat la roda i l'arada.</div>
+        <div><i></i>Hi ha una fotografia clara del monument.</div>
+        <div><i></i>He explicat els poblats, el comerç i la societat.</div>
+        <div><i></i>N'he indicat la localització i el tipus.</div>
+        <div><i></i>He justificat la conservació del monument.</div>
+        <div><i></i>He respectat la datació de la font.</div>
+        <div><i></i>He inclòs dues accions per protegir-lo.</div>
+        <div><i></i>He explicat com és i què se sap de la seva funció.</div>
+        <div><i></i>He revisat l'ortografia.</div>
+        <div><i></i>He afegit dues etiquetes a la fotografia.</div>
+        <div><i></i>Hi apareixen el meu nom i les fonts.</div>
+      </div>
+    </div>
+
+    <div class="sort"><svg viewBox="0 0 48 40"><use href="#dolmen"/></svg>Molta sort i bona feina!<svg viewBox="0 0 48 40"><use href="#menhir"/></svg></div>
+  </div>
+  <div class="peu"><span>L'Edat dels Metalls · Pòster d'un monument megalític</span><span>pàg. 6</span></div>
+  <div class="sanefa baix"><svg><rect width="100%" height="100%" fill="url(#zigb)"/></svg></div>
+</section>
+</body>
+</html>
