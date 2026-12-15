@@ -31,13 +31,14 @@ Web de prova per anar penjant materials de 1r d'ESO.
 
 1. Obre `temes/grecia.html` i copia'n tot el contingut.
 2. A la carpeta `temes/`, **Add file → Create new file**, posa-li nom (per exemple `edat-mitjana.html`) i enganxa-hi el contingut. Canvia el número i el títol.
-3. A `index.html`, copia un bloc `<a class="tema"> … </a>` i canvia'n l'enllaç (`temes/edat-mitjana.html`), el número, el títol, el color (`t1` taronja · `t2` groc · `t3` blau · `t4` vermell · `t5` verd · `t6` lila) i la imatge (puja-la a `img/temes/`, millor en PNG amb fons transparent).
+3. A `index.html`, copia un bloc `<a class="tema"> … </a>` i canvia'n l'enllaç (`temes/edat-mitjana.html`), el número, el títol, el color (`t1` taronja · `t2` groc · `t3` blau · `t4` vermell · `t5` verd · `t6` lila · `t7` turquesa) i la imatge (puja-la a `img/temes/`, millor en PNG amb fons transparent).
 
 ## Temes
 
-1. **La Prehistòria**: 1.1 Què és la història?
-2. **Les primeres civilitzacions**: 2.1 Mesopotàmia · 2.2 Egipte
-3. **Grècia**
-4. **Roma**
-5. **Orientar-se**: 5.1 Punts cardinals i direccions · 5.2 Paral·lels i meridians, tròpics i cercles polars · 5.3 Latitud i longitud (GPS) · 5.4 Fusos horaris · 5.5 Cartografia i mapes
-6. **Mapes físics i polítics**: 6.1 Pangea i plaques tectòniques · 6.2 Mars, oceans i continents · 6.3 Formes de relleu · 6.4 Mapes físics
+1. **Què és la història?**
+2. **La Prehistòria**
+3. **Les primeres civilitzacions**: 3.1 Mesopotàmia · 3.2 Egipte
+4. **Grècia**
+5. **Roma**
+6. **Orientar-se**: 6.1 Punts cardinals i direccions · 6.2 Paral·lels i meridians, tròpics i cercles polars · 6.3 Latitud i longitud (GPS) · 6.4 Fusos horaris · 6.5 Cartografia i mapes
+7. **Mapes físics i polítics**: 7.1 Pangea i plaques tectòniques · 7.2 Mars, oceans i continents · 7.3 Formes de relleu · 7.4 Mapes físics

@@ -14,6 +14,7 @@
   --t4a:#D7263D; --t4b:#FF6B9A;   /* vermell  · Roma */
   --t5a:#0E9F6E; --t5b:#7BE495;   /* verd     · Orientar-se */
   --t6a:#7B2FF7; --t6b:#C77DFF;   /* lila     · Mapes */
+  --t7a:#0A8F9E; --t7b:#3EE0D0;   /* turquesa · Què és la història? */
 }
 *{box-sizing:border-box}
 html,body{overflow-x:clip}
@@ -56,7 +57,7 @@ footer{text-align:center;padding:28px 24px 40px;color:var(--tinta-2);font-size:1
 .tema .peu{position:relative;z-index:1;margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-weight:600}
 .tema .peu b{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--a);display:grid;place-items:center;font-size:20px}
 .t1{--a:var(--t1a);--b:var(--t1b)}.t2{--a:var(--t2a);--b:var(--t2b)}.t3{--a:var(--t3a);--b:var(--t3b)}
-.t4{--a:var(--t4a);--b:var(--t4b)}.t5{--a:var(--t5a);--b:var(--t5b)}.t6{--a:var(--t6a);--b:var(--t6b)}
+.t4{--a:var(--t4a);--b:var(--t4b)}.t5{--a:var(--t5a);--b:var(--t5b)}.t6{--a:var(--t6a);--b:var(--t6b)}.t7{--a:var(--t7a);--b:var(--t7b)}
 
 /* ---------- Pàgina de tema ---------- */
 .cap-tema{position:relative;margin:20px 0 8px;padding:34px 34px 30px;border-radius:32px;color:#fff;overflow:hidden;
