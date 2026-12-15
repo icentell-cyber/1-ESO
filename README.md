@@ -67,4 +67,4 @@ La pàgina `temes/diccionari.html` té l'enunciat de l'activitat de les paraules
 | `fitxes/diccionari-part-1.html` · `documents/diccionari-part-1.pdf` | Part 1. Fonts i procés d'hominització (Tema 1) |
 | `fitxes/diccionari-part-2.html` · `documents/diccionari-part-2.pdf` | Part 2. La Prehistòria (Tema 2) |
 
-Per afegir la fitxa d'un tema nou, copia el parell de targetes del Tema 1 a `temes/diccionari.html` (i, si vols, a la pàgina del tema) i canvia el nom dels fitxers.
+Per afegir la fitxa d'un tema nou, copia la targeta del Tema 1 a `temes/diccionari.html` (i, si vols, a la pàgina del tema) i canvia el nom dels fitxers.
