@@ -1,0 +1,46 @@
+/* Estil comú de totes les pàgines (portada i temes) */
+:root{
+  --ink:#1E2140; --ink-2:#4A4E6B; --paper:#FBF6EC; --card:#FFFFFF; --line:#E6DDCB;
+  --pres:#1F5FD0; --fitxa:#E8532B; --web:#14A38B; --doc:#8A5CD0;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 Nunito,system-ui,sans-serif}
+a{color:inherit}
+
+/* Capçalera */
+.hero{background:linear-gradient(120deg,#0E286E 0%,#1F5FD0 60%,#14A38B 130%)}
+.hero-in{max-width:1120px;margin:0 auto;padding:56px 24px 44px;color:#fff}
+.kicker{display:inline-block;font:600 13px/1 Fredoka,sans-serif;letter-spacing:.12em;text-transform:uppercase;background:#F9C93A;color:var(--ink);padding:7px 12px;border-radius:999px;transform:rotate(-2deg);text-decoration:none}
+h1{font:700 clamp(36px,6vw,60px)/1.02 Fredoka,sans-serif;margin:14px 0 10px;max-width:18ch}
+.hero p{margin:0;max-width:44ch;font-size:18px;opacity:.95}
+.tornar{display:inline-block;margin-bottom:14px;color:#fff;font:600 15px/1 Fredoka,sans-serif;text-decoration:none;background:rgba(0,0,0,.25);padding:9px 14px;border-radius:999px}
+.tornar:hover{background:rgba(0,0,0,.4)}
+
+main{max-width:1120px;margin:0 auto;padding:40px 24px 64px}
+footer{border-top:1px solid var(--line);text-align:center;padding:28px 24px;color:var(--ink-2);font-size:14px}
+
+/* Portada: rajoles grans de tema */
+.temes{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.tema{display:flex;flex-direction:column;justify-content:space-between;min-height:220px;padding:24px;border:2.5px solid var(--ink);border-radius:22px;box-shadow:7px 7px 0 var(--ink);text-decoration:none;color:#fff;transition:transform .12s,box-shadow .12s}
+.tema:hover{transform:translate(-3px,-3px);box-shadow:10px 10px 0 var(--ink)}
+.tema:focus-visible{outline:3px solid #F9C93A;outline-offset:4px}
+.tema .num{font:700 20px/1 Fredoka,sans-serif;opacity:.9;letter-spacing:.06em;text-transform:uppercase}
+.tema .titol{font:700 clamp(34px,4.5vw,46px)/1.02 Fredoka,sans-serif;margin:8px 0}
+.tema .peu{font:600 15px/1 Fredoka,sans-serif;display:flex;justify-content:space-between;opacity:.95}
+.c1{background:#1F5FD0}.c2{background:#E8532B}.c3{background:#14A38B}
+.c4{background:#8A5CD0}.c5{background:#D9A21B}.c6{background:#C2366B}
+
+/* Pàgina de tema: targetes de materials */
+h2{font:600 15px/1 Fredoka,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:28px 0 12px}
+h2:first-child{margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:8px;background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:18px 18px 16px;text-decoration:none;box-shadow:5px 5px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.card:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.card:focus-visible{outline:3px solid #F9C93A;outline-offset:3px}
+.tag{align-self:flex-start;font:600 12px/1 Fredoka,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;padding:6px 10px;border-radius:999px}
+.t-pres{background:var(--pres)}.t-fitxa{background:var(--fitxa)}.t-web{background:var(--web)}.t-doc{background:var(--doc)}
+.card strong{font:600 21px/1.2 Fredoka,sans-serif}
+.card .desc{color:var(--ink-2);font-size:15.5px}
+.card .meta{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--ink-2);display:flex;justify-content:space-between}
+.card .meta b{color:var(--ink)}
+.empty{border:2px dashed var(--line);border-radius:16px;padding:22px;color:var(--ink-2);text-align:center}

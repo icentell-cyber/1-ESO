@@ -8,7 +8,9 @@ Web de prova per anar penjant materials de 1r d'ESO.
 
 | Carpeta | Què hi va |
 |---|---|
-| `index.html` | La pàgina principal, amb una targeta per a cada material |
+| `index.html` | La portada, amb una rajola gran per a cada tema |
+| `temes/` | Una pàgina per tema (`tema-1.html`, `tema-2.html`…) amb els seus materials |
+| `estil.css` | Colors i estil comuns de totes les pàgines |
 | `fitxes/` | Fitxes en HTML (es poden imprimir en A4) |
 | `presentacions/` | Presentacions |
 | `documents/` | PDFs i altres documents |
@@ -18,6 +20,12 @@ Web de prova per anar penjant materials de 1r d'ESO.
 1. Entra a la carpeta `documents/` i prem **Add file → Upload files**.
 2. Arrossega el PDF (millor sense espais ni accents al nom: `fitxa-tema-1.pdf`).
 3. Prem **Commit changes**.
-4. Obre `index.html`, prem el llapis ✏️ i copia un bloc `<a class="card"> … </a>`.
-   Canvia `href="documents/fitxa-tema-1.pdf"`, el títol i la descripció.
+4. Obre `temes/tema-1.html`, prem el llapis ✏️ i copia un bloc `<a class="card"> … </a>`.
+   Canvia `href="../documents/fitxa-tema-1.pdf"` (amb `../` al davant), el títol i la descripció.
 5. **Commit changes**. En 1–2 minuts el canvi surt a la web.
+
+## Com afegir un tema nou
+
+1. Obre `temes/tema-2.html`, copia'n tot el contingut.
+2. A la carpeta `temes/`, **Add file → Create new file**, anomena'l `tema-3.html` i enganxa-hi el contingut. Canvia el número i el títol.
+3. A `index.html`, copia un bloc `<a class="tema"> … </a>` i canvia'n l'enllaç (`temes/tema-3.html`), el número, el títol i el color (`c1`…`c6`).
