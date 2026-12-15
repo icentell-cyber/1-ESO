@@ -99,9 +99,11 @@ ol.lletres{list-style:lower-alpha}
 .lectura h2:first-child{margin-top:0}
 .lectura ul{margin:0 0 2.6mm;padding-left:5.5mm}
 .lectura li{margin:0 0 2mm;text-align:justify;line-height:1.55}
+.lectura p,.lectura li{orphans:2;widows:2}
+.lectura h2{break-inside:avoid}
 .lectura li::marker{color:var(--a)}
 .lectura .intro{font-size:12pt}
-.lectura section{break-inside:avoid-page}
+.lectura section{break-inside:auto}
 
 /* Passos de l'activitat */
 .passos{display:flex;flex-direction:column;gap:3.5mm}
@@ -124,6 +126,10 @@ ol.lletres{list-style:lower-alpha}
 .lliurament{background:var(--groc)}
 .lliurament .ic{background:var(--ink)}
 .atencio p{margin:0}
+.lectura li:last-child{break-inside:avoid}
+.exemple-img img{max-height:52mm}
+.final{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.seccio{display:flex;align-items:center;gap:3mm;font:700 15pt/1.1 Fredoka,sans-serif;margin:2mm 0 0;padding-bottom:2mm;border-bottom:.6mm dashed var(--a)}
 </style>
 </head>
 <body>
@@ -131,13 +137,34 @@ ol.lletres{list-style:lower-alpha}
 <div class="full">
   <header class="cap">
     <div>
-      <span class="kicker">Lectura · Tema 2</span>
+      <span class="kicker">Activitat · Tema 2</span>
       <h1>El Paleolític</h1>
-      <p>La vida quotidiana dels pobles caçadors</p>
+      <p>Lectura, subratllat i mapa mental</p>
     </div>
     <img src="../../img/activitats/paleolitic-text.png" alt="">
   </header>
   <div class="cos">
+    <div class="card">
+      <p class="titol-card"><span class="ic">?</span>Què farem?</p>
+      <div class="passos">
+        <div class="pas"><span class="n">1</span><div><h3>Lectura conjunta</h3><p>Llegirem el text <i>La vida quotidiana dels pobles caçadors</i> entre tots i resoldrem els dubtes.</p></div></div>
+        <div class="pas"><span class="n">2</span><div><h3>Lectura individual i subratllat</h3><p>Torna a llegir el text a la teva còpia de Word i subratlla les idees principals i les paraules clau. Recorda: <b>no ho has de subratllar tot!</b></p></div></div>
+        <div class="pas"><span class="n">3</span><div><h3>Elaboració d'un mapa mental</h3><p>Organitza i resumeix la informació del text de manera visual, clara i ordenada, utilitzant branques, paraules clau i colors.</p></div></div>
+      </div>
+    </div>
+
+    <div class="final">
+    <div class="card">
+      <p class="titol-card"><span class="ic">📅</span>Entrega de l'activitat</p>
+      <p style="margin:0">El mapa mental s'ha de fer a classe. Si no tens temps d'acabar-lo, l'hauràs d'acabar a casa com a deures.</p>
+    </div>
+
+    <div class="card atencio">
+      <p class="titol-card"><span class="ic">!</span>Atenció!</p>
+      <p>Un cop el tinguis enllestit, fes una <b>fotografia clara</b> del teu mapa mental i penja-la en aquesta tasca de <b>Google Classroom</b>.</p>
+    </div>
+    </div>
+    <p class="seccio"><span>📖</span> El text: <i>La vida quotidiana dels pobles caçadors</i></p>
     <article class="lectura">
       <p class="intro">Els primers humans van habitar Àfrica, en zones de clima càlid. Però, en estendre's per Europa i Àsia, van haver d'adaptar-se a l'alternança de períodes glacials, de clima molt fred, en els quals el gel cobria, de manera permanent, territoris molt extensos, amb períodes interglacials, de clima més benigne i temperatures més moderades.</p>
       <p>La vida d'homes i dones en un medi tan advers era molt difícil, i la majoria dels seus esforços es van centrar a aconseguir aliments per sobreviure.</p>
@@ -178,6 +205,29 @@ ol.lletres{list-style:lower-alpha}
       </ul>
       </section>
     </article>
+    <p class="seccio" style="break-after:avoid"><span>🧠</span> El mapa mental</p>
+    <div class="card">
+      <p class="titol-card"><span class="ic">✎</span>Com es fa un mapa mental?</p>
+      <div class="esquema" aria-hidden="true">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 50 Q 39.5 34.0 17 18" stroke="#E8532B" stroke-width="1.6" fill="none" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="M50 50 Q 60.5 34.0 83 18" stroke="#14A38B" stroke-width="1.6" fill="none" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="M50 50 Q 39.5 67.0 17 84" stroke="#1F5FD0" stroke-width="1.6" fill="none" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="M50 50 Q 60.5 67.0 83 84" stroke="#8A5CD0" stroke-width="1.6" fill="none" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="M50 50 Q 44.0 29.5 50 9" stroke="#C98200" stroke-width="1.6" fill="none" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+        <span class="centre">EL PALEOLÍTIC</span>
+        <span class="branca" style="left:17%;top:18%;border-color:#E8532B;color:#E8532B">Economia depredadora</span><span class="branca" style="left:83%;top:18%;border-color:#14A38B;color:#14A38B">Vida nòmada</span><span class="branca" style="left:17%;top:84%;border-color:#1F5FD0;color:#1F5FD0">Tecnologia i invents</span><span class="branca" style="left:83%;top:84%;border-color:#8A5CD0;color:#8A5CD0">Societat tribal</span><span class="branca" style="left:50%;top:9%;border-color:#C98200;color:#C98200">Creences</span>
+      </div>
+      <ul class="claus">
+        <li><b>Tema central</b><span>Escriu <b>EL PALEOLÍTIC</b> al centre del full.</span></li>
+        <li><b>Idees principals</b><span>Dibuixa cinc branques: economia depredadora, vida nòmada, tecnologia i invents, societat tribal i creences.</span></li>
+        <li><b>Idees secundàries</b><span>Afegeix branques més petites amb la informació important de cada apartat.</span></li>
+        <li><b>Paraules clau</b><span>Utilitza paraules o frases curtes. <b>No copiïs paràgrafs sencers!</b></span></li>
+        <li><b>Presentació</b><span>Fes servir colors, símbols o dibuixos perquè el mapa sigui clar i fàcil d'estudiar.</span></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <p class="titol-card"><span class="ic">💡</span>Un exemple per agafar idees</p>
+      <p style="margin:0 0 3mm">T'he adjuntat alguns exemples de mapes mentals perquè puguis veure com són i agafar idees per elaborar el teu. <b>No cal copiar-los!</b></p>
+      <figure class="exemple-img"><img src="../../img/activitats/exemple-mapa-mental.jpg" alt="Exemple de mapa mental amb un tema central i moltes branques de colors amb paraules clau i dibuixos"><figcaption>Exemple de mapa mental: tema al centre, branques de colors, paraules curtes i dibuixos.</figcaption></figure>
+    </div>
+
 
   </div>
 </div>
