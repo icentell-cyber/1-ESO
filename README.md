@@ -10,9 +10,9 @@ Web de prova per anar penjant materials de 1r d'ESO.
 |---|---|
 | `index.html` | La portada, amb una rajola gran per a cada tema |
 | `temes/` | Una pàgina per tema amb els seus apartats i materials |
-| `estil.css` | Estil «llibreta escolar» comú a totes les pàgines |
-| `img/icones/` | Icones d'història per als temes |
-| `fonts/` | Lletres de la web (Patrick Hand i Nunito, llicència OFL) |
+| `estil.css` | Estil «net i modern» comú a totes les pàgines (colors de cada tema a dalt de tot) |
+| `img/temes/` | Il·lustració de cada tema (fetes amb Canva) |
+| `fonts/` | Lletra de la web (Outfit, llicència OFL) |
 | `fitxes/` | Fitxes en HTML (es poden imprimir en A4) |
 | `presentacions/` | Presentacions |
 | `documents/` | PDFs i altres documents |
@@ -31,9 +31,7 @@ Web de prova per anar penjant materials de 1r d'ESO.
 
 1. Obre `temes/grecia.html` i copia'n tot el contingut.
 2. A la carpeta `temes/`, **Add file → Create new file**, posa-li nom (per exemple `edat-mitjana.html`) i enganxa-hi el contingut. Canvia el número i el títol.
-3. A `index.html`, copia un bloc `<a class="tema"> … </a>` i canvia'n l'enllaç (`temes/edat-mitjana.html`), el número, el títol, el color (`c1` groc · `c2` rosa · `c3` verd · `c4` blau · `c5` taronja · `c6` lila) i la icona.
-
-Icones disponibles a `img/icones/`: `rellotge-sorra` (el temps, què és la història) · `ma-rupestre` i `punta-llanca` (Prehistòria) · `zigurat` (Mesopotàmia) · `piramide` (Egipte) · `columna` (Grècia) · `casc-roma` (Roma) · `bruixola` (orientar-se) · `globus` (mapes).
+3. A `index.html`, copia un bloc `<a class="tema"> … </a>` i canvia'n l'enllaç (`temes/edat-mitjana.html`), el número, el títol, el color (`t1` taronja · `t2` groc · `t3` blau · `t4` vermell · `t5` verd · `t6` lila) i la imatge (puja-la a `img/temes/`, millor en PNG amb fons transparent).
 
 ## Temes
 
