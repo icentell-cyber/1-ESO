@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diccionari de les Ciències Socials · On i quan?</title>
+<link rel="stylesheet" href="../estil.css?v=202612151100">
+</head>
+<body class="t9">
+
+<header class="hero">
+  <div class="hero-in">
+    <div>
+      <a class="tornar" href="../">← Tots els temes</a><br>
+      <span class="kicker">Vocabulari</span>
+      <h1>Diccionari de les Ciències Socials</h1>
+      <p>Les paraules clau del curs, explicades de manera senzilla. Escriu una paraula per buscar-la o tria un tema.</p>
+    </div>
+    <img class="hero-img" src="../img/temes/diccionari.png" alt="">
+  </div>
+</header>
+
+<div class="cercador">
+  <div class="cercador-in">
+    <input id="cerca" type="search" placeholder="Busca una paraula… (per exemple: latitud)" aria-label="Busca una paraula" autocomplete="off">
+    <div class="filtres" role="group" aria-label="Filtra per tema">
+      <button class="filtre actiu" data-tema="">Tots</button>
+      <button class="filtre t7" data-tema="que-es-la-historia">1. Què és la història?</button>
+      <button class="filtre t1" data-tema="prehistoria">2. La Prehistòria</button>
+      <button class="filtre t2" data-tema="primeres-civilitzacions">3. Les primeres civilitzacions</button>
+      <button class="filtre t3" data-tema="grecia">4. Grècia</button>
+      <button class="filtre t4" data-tema="roma">5. Roma</button>
+      <button class="filtre t5" data-tema="orientar-se">6. Orientar-se</button>
+      <button class="filtre t6" data-tema="mapes">7. Mapes físics i polítics</button>
+    </div>
+    <p id="compte" class="compte"></p>
+  </div>
+</div>
+
+<main>
+  <!-- PER AFEGIR UNA PARAULA: copia un bloc <article class="terme"> … </article> dins de la lletra que toqui.
+       data-tema ha de ser el nom del fitxer del tema (sense .html): que-es-la-historia · prehistoria ·
+       primeres-civilitzacions · grecia · roma · orientar-se · mapes -->
+
+  <section class="lletra" id="lletra-A">
+    <h2 class="lletra-cap">A</h2>
+    <div class="termes">
+      <article class="terme" data-tema="que-es-la-historia">
+        <h3>aC i dC</h3>
+        <p>Abreviatures d'«abans de Crist» i «després de Crist». L'any 1 dC marca l'inici del nostre calendari; els anys aC es compten cap enrere.</p>
+        <a class="terme-tema t7" href="que-es-la-historia.html">Tema 1 · Què és la història?</a>
+      </article>
+      <article class="terme" data-tema="grecia">
+        <h3>Acròpoli</h3>
+        <p>Part alta i fortificada d'una ciutat grega, on hi havia els temples més importants, com el Partenó d'Atenes.</p>
+        <a class="terme-tema t3" href="grecia.html">Tema 4 · Grècia</a>
+      </article>
+      <article class="terme" data-tema="mapes">
+        <h3>Altiplà</h3>
+        <p>Terreny extens i pla, però situat a molta altitud, com la Meseta central de la península Ibèrica.</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+      <article class="terme" data-tema="mapes">
+        <h3>Altitud</h3>
+        <p>Alçada d'un punt respecte al nivell del mar, mesurada en metres.</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+      <article class="terme" data-tema="que-es-la-historia">
+        <h3>Arqueologia</h3>
+        <p>Ciència que estudia el passat a partir de les restes materials (eines, ossos, edificis…) que s'han trobat, sovint excavant el terra.</p>
+        <a class="terme-tema t7" href="que-es-la-historia.html">Tema 1 · Què és la història?</a>
+      </article>
+      <article class="terme" data-tema="prehistoria">
+        <h3>Art rupestre</h3>
+        <p>Pintures i gravats que els éssers humans de la Prehistòria feien a les parets de coves i abrics de roca.</p>
+        <a class="terme-tema t1" href="prehistoria.html">Tema 2 · La Prehistòria</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-C">
+    <h2 class="lletra-cap">C</h2>
+    <div class="termes">
+      <article class="terme" data-tema="roma">
+        <h3>Calçada</h3>
+        <p>Camí empedrat construït pels romans per unir les ciutats de l'Imperi.</p>
+        <a class="terme-tema t4" href="roma.html">Tema 5 · Roma</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Cartografia</h3>
+        <p>Ciència i tècnica de fer mapes.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Cercles polars</h3>
+        <p>Dos paral·lels situats a uns 66° de l'equador: el cercle polar àrtic, al nord, i el cercle polar antàrtic, al sud.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+      <article class="terme" data-tema="primeres-civilitzacions">
+        <h3>Civilització</h3>
+        <p>Societat organitzada, amb ciutats, un govern, lleis, escriptura i una cultura pròpia. Les primeres van néixer a la vora de grans rius.</p>
+        <a class="terme-tema t2" href="primeres-civilitzacions.html">Tema 3 · Les primeres civilitzacions</a>
+      </article>
+      <article class="terme" data-tema="primeres-civilitzacions">
+        <h3>Codi d'Hammurabi</h3>
+        <p>Un dels reculls de lleis escrites més antics que es conserven, del rei Hammurabi de Babilònia (cap al 1750 aC).</p>
+        <a class="terme-tema t2" href="primeres-civilitzacions.html">Tema 3 · Les primeres civilitzacions</a>
+      </article>
+      <article class="terme" data-tema="grecia">
+        <h3>Colònia</h3>
+        <p>Ciutat fundada per grecs fora de Grècia, a les costes de la Mediterrània, com Empúries.</p>
+        <a class="terme-tema t3" href="grecia.html">Tema 4 · Grècia</a>
+      </article>
+      <article class="terme" data-tema="mapes">
+        <h3>Continent</h3>
+        <p>Gran extensió de terra envoltada d'oceans. N'hi ha sis: Àfrica, Amèrica, Àsia, Europa, Oceania i l'Antàrtida.</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Coordenades geogràfiques</h3>
+        <p>La latitud i la longitud d'un punt. Juntes indiquen la seva posició exacta a la Terra, com fa el GPS.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-D">
+    <h2 class="lletra-cap">D</h2>
+    <div class="termes">
+      <article class="terme" data-tema="grecia">
+        <h3>Democràcia</h3>
+        <p>Forma de govern en què el poder és del poble. Va néixer a Atenes al segle V aC, tot i que només hi podien participar els homes lliures nascuts a la ciutat.</p>
+        <a class="terme-tema t3" href="grecia.html">Tema 4 · Grècia</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-E">
+    <h2 class="lletra-cap">E</h2>
+    <div class="termes">
+      <article class="terme" data-tema="prehistoria">
+        <h3>Edat dels Metalls</h3>
+        <p>Última etapa de la Prehistòria, en què es va aprendre a treballar metalls: primer el coure, després el bronze i finalment el ferro.</p>
+        <a class="terme-tema t1" href="prehistoria.html">Tema 2 · La Prehistòria</a>
+      </article>
+      <article class="terme" data-tema="que-es-la-historia">
+        <h3>Edats de la història</h3>
+        <p>Grans etapes en què es divideix el passat: Prehistòria, Edat Antiga, Edat Mitjana, Edat Moderna i Edat Contemporània.</p>
+        <a class="terme-tema t7" href="que-es-la-historia.html">Tema 1 · Què és la història?</a>
+      </article>
+      <article class="terme" data-tema="que-es-la-historia">
+        <h3>Eix cronològic</h3>
+        <p>Línia on es col·loquen els fets històrics en ordre, segons la data en què van passar. També se'n diu línia del temps.</p>
+        <a class="terme-tema t7" href="que-es-la-historia.html">Tema 1 · Què és la història?</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Equador</h3>
+        <p>Paral·lel principal, que divideix la Terra en dos hemisferis: el nord i el sud.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Escala</h3>
+        <p>Relació entre la mida d'un mapa i la mida real del territori. Per exemple, 1:100.000 vol dir que 1 cm del mapa són 100.000 cm (1 km) de la realitat.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+      <article class="terme" data-tema="primeres-civilitzacions">
+        <h3>Escriptura cuneïforme</h3>
+        <p>Escriptura de Mesopotàmia, feta amb signes en forma de falca gravats sobre tauletes d'argila.</p>
+        <a class="terme-tema t2" href="primeres-civilitzacions.html">Tema 3 · Les primeres civilitzacions</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-F">
+    <h2 class="lletra-cap">F</h2>
+    <div class="termes">
+      <article class="terme" data-tema="primeres-civilitzacions">
+        <h3>Faraó</h3>
+        <p>Rei de l'antic Egipte. Tenia tot el poder i els egipcis el consideraven un déu.</p>
+        <a class="terme-tema t2" href="primeres-civilitzacions.html">Tema 3 · Les primeres civilitzacions</a>
+      </article>
+      <article class="terme" data-tema="que-es-la-historia">
+        <h3>Font històrica</h3>
+        <p>Qualsevol cosa que ens dona informació sobre el passat: un document, una eina, un edifici, una pintura, una fotografia o un testimoni oral.</p>
+        <a class="terme-tema t7" href="que-es-la-historia.html">Tema 1 · Què és la història?</a>
+      </article>
+      <article class="terme" data-tema="que-es-la-historia">
+        <h3>Font primària</h3>
+        <p>Font que es va fer en l'època que s'estudia, com una carta antiga, una moneda romana o les restes d'un poblat.</p>
+        <a class="terme-tema t7" href="que-es-la-historia.html">Tema 1 · Què és la història?</a>
+      </article>
+      <article class="terme" data-tema="que-es-la-historia">
+        <h3>Font secundària</h3>
+        <p>Font feta després, per algú que estudia el passat, com un llibre d'història o un documental.</p>
+        <a class="terme-tema t7" href="que-es-la-historia.html">Tema 1 · Què és la història?</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Fus horari</h3>
+        <p>Cadascuna de les 24 franges en què es divideix la Terra, d'uns 15° d'amplada, on es fa servir la mateixa hora.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-H">
+    <h2 class="lletra-cap">H</h2>
+    <div class="termes">
+      <article class="terme" data-tema="que-es-la-historia">
+        <h3>Història</h3>
+        <p>Ciència que estudia els fets del passat de la humanitat a partir de les fonts històriques. Comença amb l'aparició de l'escriptura, cap al 3000 aC.</p>
+        <a class="terme-tema t7" href="que-es-la-historia.html">Tema 1 · Què és la història?</a>
+      </article>
+      <article class="terme" data-tema="prehistoria">
+        <h3>Hominització</h3>
+        <p>Procés d'evolució, al llarg de milions d'anys, que va portar des dels primers homínids fins a l'ésser humà actual (Homo sapiens).</p>
+        <a class="terme-tema t1" href="prehistoria.html">Tema 2 · La Prehistòria</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-I">
+    <h2 class="lletra-cap">I</h2>
+    <div class="termes">
+      <article class="terme" data-tema="mapes">
+        <h3>Illa</h3>
+        <p>Terra envoltada d'aigua per tots els costats, com Mallorca.</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+      <article class="terme" data-tema="roma">
+        <h3>Imperi romà</h3>
+        <p>Etapa de la història de Roma (27 aC – 476 dC) en què el poder estava en mans d'un emperador. Va arribar a dominar tota la Mediterrània.</p>
+        <a class="terme-tema t4" href="roma.html">Tema 5 · Roma</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-J">
+    <h2 class="lletra-cap">J</h2>
+    <div class="termes">
+      <article class="terme" data-tema="primeres-civilitzacions">
+        <h3>Jeroglífic</h3>
+        <p>Escriptura de l'antic Egipte, feta amb dibuixos i símbols.</p>
+        <a class="terme-tema t2" href="primeres-civilitzacions.html">Tema 3 · Les primeres civilitzacions</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-L">
+    <h2 class="lletra-cap">L</h2>
+    <div class="termes">
+      <article class="terme" data-tema="orientar-se">
+        <h3>Latitud</h3>
+        <p>Distància d'un punt a l'equador, mesurada en graus. Pot ser nord o sud (de 0° a 90°).</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+      <article class="terme" data-tema="roma">
+        <h3>Legió</h3>
+        <p>Unitat principal de l'exèrcit romà, formada per milers de soldats anomenats legionaris.</p>
+        <a class="terme-tema t4" href="roma.html">Tema 5 · Roma</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Llegenda</h3>
+        <p>Part del mapa que explica què vol dir cada símbol i cada color.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Llevant / Orient</h3>
+        <p>L'est: la direcció per on surt el sol.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Longitud</h3>
+        <p>Distància d'un punt al meridià de Greenwich, mesurada en graus. Pot ser est o oest (de 0° a 180°).</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-M">
+    <h2 class="lletra-cap">M</h2>
+    <div class="termes">
+      <article class="terme" data-tema="mapes">
+        <h3>Mapa físic</h3>
+        <p>Mapa que representa el relleu, els rius, els mars i les altres formes naturals d'un territori.</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+      <article class="terme" data-tema="mapes">
+        <h3>Mapa polític</h3>
+        <p>Mapa que representa com s'organitzen les persones en un territori: països, fronteres, capitals i ciutats.</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+      <article class="terme" data-tema="mapes">
+        <h3>Mar</h3>
+        <p>Part d'un oceà, més petita i més a prop de la costa, com la mar Mediterrània.</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+      <article class="terme" data-tema="prehistoria">
+        <h3>Megàlit</h3>
+        <p>Construcció prehistòrica feta amb grans blocs de pedra, com el menhir, el dolmen o el cromlec.</p>
+        <a class="terme-tema t1" href="prehistoria.html">Tema 2 · La Prehistòria</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Meridià</h3>
+        <p>Línia imaginària que va del pol nord al pol sud. Serveix per mesurar la longitud.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Meridià de Greenwich</h3>
+        <p>Meridià principal o meridià 0°. Passa per Greenwich (Londres) i divideix la Terra en l'hemisferi est i l'hemisferi oest.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Meridional</h3>
+        <p>Que és al sud o ve del sud.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+      <article class="terme" data-tema="primeres-civilitzacions">
+        <h3>Mesopotàmia</h3>
+        <p>Regió situada entre els rius Tigris i Eufrates (a l'actual Iraq), on van sorgir algunes de les primeres ciutats i l'escriptura. El nom vol dir «entre rius».</p>
+        <a class="terme-tema t2" href="primeres-civilitzacions.html">Tema 3 · Les primeres civilitzacions</a>
+      </article>
+      <article class="terme" data-tema="primeres-civilitzacions">
+        <h3>Momificació</h3>
+        <p>Tècnica que feien servir els egipcis per conservar els cossos dels morts, perquè creien en la vida després de la mort.</p>
+        <a class="terme-tema t2" href="primeres-civilitzacions.html">Tema 3 · Les primeres civilitzacions</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-N">
+    <h2 class="lletra-cap">N</h2>
+    <div class="termes">
+      <article class="terme" data-tema="prehistoria">
+        <h3>Neolític</h3>
+        <p>Etapa de la Prehistòria en què els éssers humans van començar a practicar l'agricultura i la ramaderia, es van fer sedentaris i van construir els primers poblats. Feien eines de pedra polida i ceràmica.</p>
+        <a class="terme-tema t1" href="prehistoria.html">Tema 2 · La Prehistòria</a>
+      </article>
+      <article class="terme" data-tema="prehistoria">
+        <h3>Nòmada</h3>
+        <p>Persona o grup que no viu sempre al mateix lloc, sinó que es desplaça per buscar aliment.</p>
+        <a class="terme-tema t1" href="prehistoria.html">Tema 2 · La Prehistòria</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-O">
+    <h2 class="lletra-cap">O</h2>
+    <div class="termes">
+      <article class="terme" data-tema="mapes">
+        <h3>Oceà</h3>
+        <p>Gran extensió d'aigua salada que separa els continents. N'hi ha cinc: Pacífic, Atlàntic, Índic, Àrtic i Antàrtic.</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-P">
+    <h2 class="lletra-cap">P</h2>
+    <div class="termes">
+      <article class="terme" data-tema="prehistoria">
+        <h3>Paleolític</h3>
+        <p>Primera i més llarga etapa de la Prehistòria. Els éssers humans eren nòmades i vivien de la caça, la pesca i la recol·lecció. Feien eines de pedra tallada.</p>
+        <a class="terme-tema t1" href="prehistoria.html">Tema 2 · La Prehistòria</a>
+      </article>
+      <article class="terme" data-tema="mapes">
+        <h3>Pangea</h3>
+        <p>Supercontinent que agrupava totes les terres emergides fa uns 300 milions d'anys. Fa uns 200 milions d'anys va començar a separar-se i va formar els continents actuals.</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Paral·lel</h3>
+        <p>Línia imaginària que fa la volta a la Terra de manera paral·lela a l'equador. Serveix per mesurar la latitud.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+      <article class="terme" data-tema="mapes">
+        <h3>Península</h3>
+        <p>Terra envoltada d'aigua per tots els costats menys per un, que la uneix al continent, com la península Ibèrica.</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+      <article class="terme" data-tema="primeres-civilitzacions">
+        <h3>Piràmide</h3>
+        <p>Gran tomba de pedra construïda per als faraons de l'antic Egipte.</p>
+        <a class="terme-tema t2" href="primeres-civilitzacions.html">Tema 3 · Les primeres civilitzacions</a>
+      </article>
+      <article class="terme" data-tema="mapes">
+        <h3>Placa tectònica</h3>
+        <p>Cadascun dels grans fragments en què està dividida l'escorça terrestre. Es mouen molt a poc a poc i, quan xoquen o se separen, provoquen terratrèmols, volcans i serralades.</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+      <article class="terme" data-tema="mapes">
+        <h3>Plana</h3>
+        <p>Terreny extens i pla, situat a poca altitud.</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+      <article class="terme" data-tema="grecia">
+        <h3>Polis</h3>
+        <p>Ciutat estat de l'antiga Grècia: una ciutat independent amb el seu territori, les seves lleis i el seu govern, com Atenes o Esparta.</p>
+        <a class="terme-tema t3" href="grecia.html">Tema 4 · Grècia</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Ponent / Occident</h3>
+        <p>L'oest: la direcció per on es pon el sol.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+      <article class="terme" data-tema="prehistoria">
+        <h3>Prehistòria</h3>
+        <p>Etapa més llarga del passat humà: va des de l'aparició dels primers éssers humans fins a la invenció de l'escriptura. Es divideix en Paleolític, Neolític i Edat dels Metalls.</p>
+        <a class="terme-tema t1" href="prehistoria.html">Tema 2 · La Prehistòria</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Punts cardinals</h3>
+        <p>Les quatre direccions principals per orientar-se: nord, sud, est i oest.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-R">
+    <h2 class="lletra-cap">R</h2>
+    <div class="termes">
+      <article class="terme" data-tema="mapes">
+        <h3>Relleu</h3>
+        <p>Conjunt de formes de la superfície terrestre: muntanyes, planes, valls, costes…</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+      <article class="terme" data-tema="roma">
+        <h3>República romana</h3>
+        <p>Etapa de la història de Roma (509 aC – 27 aC) en què el govern estava en mans de magistrats escollits i del Senat.</p>
+        <a class="terme-tema t4" href="roma.html">Tema 5 · Roma</a>
+      </article>
+      <article class="terme" data-tema="roma">
+        <h3>Romanització</h3>
+        <p>Procés pel qual els pobles conquerits per Roma van adoptar la llengua (el llatí), les lleis, les costums i la manera de viure dels romans.</p>
+        <a class="terme-tema t4" href="roma.html">Tema 5 · Roma</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-S">
+    <h2 class="lletra-cap">S</h2>
+    <div class="termes">
+      <article class="terme" data-tema="prehistoria">
+        <h3>Sedentari</h3>
+        <p>Persona o grup que viu de manera estable en un mateix lloc.</p>
+        <a class="terme-tema t1" href="prehistoria.html">Tema 2 · La Prehistòria</a>
+      </article>
+      <article class="terme" data-tema="que-es-la-historia">
+        <h3>Segle</h3>
+        <p>Període de cent anys. S'escriu amb números romans: el segle XXI va de l'any 2001 al 2100.</p>
+        <a class="terme-tema t7" href="que-es-la-historia.html">Tema 1 · Què és la història?</a>
+      </article>
+      <article class="terme" data-tema="orientar-se">
+        <h3>Septentrional</h3>
+        <p>Que és al nord o ve del nord.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+      <article class="terme" data-tema="mapes">
+        <h3>Serralada</h3>
+        <p>Conjunt de muntanyes unides entre elles, com els Pirineus.</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-T">
+    <h2 class="lletra-cap">T</h2>
+    <div class="termes">
+      <article class="terme" data-tema="orientar-se">
+        <h3>Tròpics</h3>
+        <p>Dos paral·lels situats a uns 23° de l'equador: el tròpic de Càncer, al nord, i el tròpic de Capricorn, al sud.</p>
+        <a class="terme-tema t5" href="orientar-se.html">Tema 6 · Orientar-se</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-V">
+    <h2 class="lletra-cap">V</h2>
+    <div class="termes">
+      <article class="terme" data-tema="mapes">
+        <h3>Vall</h3>
+        <p>Terreny baix entre muntanyes, per on sovint passa un riu.</p>
+        <a class="terme-tema t6" href="mapes.html">Tema 7 · Mapes físics i polítics</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lletra" id="lletra-Z">
+    <h2 class="lletra-cap">Z</h2>
+    <div class="termes">
+      <article class="terme" data-tema="primeres-civilitzacions">
+        <h3>Zigurat</h3>
+        <p>Gran temple mesopotàmic en forma de torre esglaonada, fet de maons, amb un santuari a dalt de tot.</p>
+        <a class="terme-tema t2" href="primeres-civilitzacions.html">Tema 3 · Les primeres civilitzacions</a>
+      </article>
+    </div>
+  </section>
+
+  <p id="res" class="empty" hidden>No hem trobat cap paraula. Prova d'escriure-la d'una altra manera!</p>
+</main>
+
+<script>
+(function () {
+  var cerca = document.getElementById('cerca'), compte = document.getElementById('compte'), res = document.getElementById('res');
+  var termes = Array.prototype.slice.call(document.querySelectorAll('.terme'));
+  var lletres = document.querySelectorAll('.lletra'), botons = document.querySelectorAll('.filtre');
+  var tema = '';
+  function net(t) { return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/·/g, '').replace(/ll/g, 'l'); }
+  termes.forEach(function (t) { t._text = net(t.querySelector('h3').textContent); t._tot = net(t.textContent); });
+  function filtra() {
+    var q = net(cerca.value.trim()), n = 0;
+    termes.forEach(function (t) {
+      var ok = (!tema || t.dataset.tema === tema) && (!q || t._tot.indexOf(q) !== -1);
+      t.hidden = !ok; if (ok) n++;
+    });
+    // primer les paraules que comencen pel que s'ha escrit
+    lletres.forEach(function (l) { l.hidden = !l.querySelector('.terme:not([hidden])'); });
+    compte.textContent = n + (n === 1 ? ' paraula' : ' paraules');
+    res.hidden = n !== 0;
+  }
+  cerca.addEventListener('input', filtra);
+  botons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      botons.forEach(function (x) { x.classList.remove('actiu'); });
+      b.classList.add('actiu'); tema = b.dataset.tema; filtra();
+    });
+  });
+  filtra();
+})();
+</script>
+
+<footer>On i quan? · L'aula de Socials de 1r</footer>
+</body>
+</html>

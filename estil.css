@@ -21,9 +21,10 @@
   --t6a:#8A5CD0; --t6b:#E9DEFB;   /* lila     · Mapes */
   --t7a:#0E8FA3; --t7b:#D3F2F6;   /* turquesa · Què és la història? */
   --t8a:#C2307F; --t8b:#FCE0F0;   /* magenta  · Materials adaptats (Al teu ritme) */
+  --t9a:#4B4FD8; --t9b:#E2E4FF;   /* indi     · Diccionari */
 }
 .t1{--a:var(--t1a);--b:var(--t1b)}.t2{--a:var(--t2a);--b:var(--t2b)}.t3{--a:var(--t3a);--b:var(--t3b)}
-.t4{--a:var(--t4a);--b:var(--t4b)}.t5{--a:var(--t5a);--b:var(--t5b)}.t6{--a:var(--t6a);--b:var(--t6b)}.t7{--a:var(--t7a);--b:var(--t7b)}.t8{--a:var(--t8a);--b:var(--t8b)}
+.t4{--a:var(--t4a);--b:var(--t4b)}.t5{--a:var(--t5a);--b:var(--t5b)}.t6{--a:var(--t6a);--b:var(--t6b)}.t7{--a:var(--t7a);--b:var(--t7b)}.t8{--a:var(--t8a);--b:var(--t8b)}.t9{--a:var(--t9a);--b:var(--t9b)}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -74,7 +75,7 @@ footer{border-top:1px solid var(--line);text-align:center;padding:28px 24px;colo
 .tema .peu b{color:var(--ink)}
 
 /* ---------- Portada: targeta ampla de materials adaptats ---------- */
-.adaptats{display:flex;margin-top:40px;background:var(--card);border:2px solid var(--ink);border-radius:18px;overflow:hidden;text-decoration:none;
+.adaptats{display:flex;margin-top:28px;background:var(--card);border:2px solid var(--ink);border-radius:18px;overflow:hidden;text-decoration:none;
   box-shadow:6px 6px 0 var(--ink);transition:transform .12s,box-shadow .12s}
 .adaptats:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
 .adaptats:focus-visible{outline:3px solid var(--groc);outline-offset:4px}
@@ -116,6 +117,28 @@ h2{font:700 30px/1.1 Fredoka,sans-serif;margin:0}
 .card.aviat{border-style:dashed;box-shadow:none;background:rgba(255,255,255,.6);cursor:default}
 .card.aviat:hover{transform:none}
 .empty{border:2px dashed var(--line);border-radius:16px;padding:22px;color:var(--ink-2);text-align:center}
+
+/* ---------- Diccionari ---------- */
+.cercador{position:sticky;top:0;z-index:5;background:rgba(251,246,236,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.cercador-in{max-width:1120px;margin:0 auto;padding:16px 24px 10px}
+#cerca{width:100%;font:600 19px/1.2 Nunito,sans-serif;color:var(--ink);padding:14px 18px;border:2px solid var(--ink);border-radius:14px;background:#fff;box-shadow:4px 4px 0 var(--ink);outline:none}
+#cerca:focus{box-shadow:4px 4px 0 var(--a)}
+.filtres{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px}
+.filtre{flex:none;cursor:pointer;font:600 14px/1 Fredoka,sans-serif;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:9px 13px}
+.filtre:hover{border-color:var(--ink)}
+.filtre.actiu{color:#fff;background:var(--a,var(--ink));border-color:var(--ink)}
+.filtre[data-tema=""].actiu{background:var(--ink)}
+.compte{margin:4px 0 0;font-size:14px;font-weight:700;color:var(--ink-2)}
+.lletra{padding-top:28px}
+.lletra-cap{display:inline-grid;place-items:center;width:52px;height:52px;margin-bottom:14px;font:700 28px/1 Fredoka,sans-serif;color:#fff;background:var(--a);border:2px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink)}
+.termes{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.terme{display:flex;flex-direction:column;gap:6px;background:#fff;border:2px solid var(--ink);border-radius:16px;padding:16px 18px;box-shadow:4px 4px 0 var(--ink)}
+.terme[hidden],.lletra[hidden]{display:none}
+.terme h3{margin:0;font:700 22px/1.15 Fredoka,sans-serif}
+.terme p{margin:0;color:var(--ink-2);font-size:16px}
+.terme-tema{margin-top:auto;align-self:flex-start;font:600 12px/1 Fredoka,sans-serif;letter-spacing:.04em;text-decoration:none;color:var(--a);background:var(--b);padding:7px 10px;border-radius:999px}
+.terme-tema:hover{text-decoration:underline}
+#res{margin-top:28px}
 
 @media (max-width:640px){
   .hero-in{flex-direction:column;align-items:flex-start;gap:4px}

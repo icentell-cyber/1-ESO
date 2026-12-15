@@ -56,3 +56,18 @@ Per afegir-hi un dossier, segueix els mateixos passos que per a qualsevol materi
   <span class="meta"><span>PDF · 6 pàgines</span><b>Obrir →</b></span>
 </a>
 ```
+
+## Diccionari de les Ciències Socials
+
+La pàgina `temes/diccionari.html` té les paraules clau del curs, ordenades per lletra, amb un cercador i filtres per tema.
+Per afegir-hi una paraula, copia un bloc `<article class="terme"> … </article>` dins de la lletra que toqui:
+
+```html
+<article class="terme" data-tema="roma">
+  <h3>Fòrum</h3>
+  <p>Plaça principal d'una ciutat romana, on hi havia els edificis públics i el mercat.</p>
+  <a class="terme-tema t4" href="roma.html">Tema 5 · Roma</a>
+</article>
+```
+
+`data-tema` és el nom del fitxer del tema sense `.html`, i el color (`t1`…`t7`) és el del tema.
