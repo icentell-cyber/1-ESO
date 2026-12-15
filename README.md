@@ -14,7 +14,7 @@ L'aula de Socials: web per anar penjant materials de Geografia i Història de 1r
 | `img/temes/` | Il·lustració de cada tema (fetes amb Canva) |
 | `fonts/` | Lletres de la web (Fredoka i Nunito, llicència OFL) |
 | `fitxes/` | Fitxes en HTML (es poden imprimir en A4) |
-| `presentacions/` | Presentacions |
+| `presentacions/tema-N/` | Presentacions de cada tema (PDF + miniatura .jpg de la portada) |
 | `documents/` | PDFs i altres documents |
 
 ## Com penjar un PDF des del web de GitHub (sense programes)
