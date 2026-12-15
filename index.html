@@ -5,33 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Materials · 1r ESO</title>
 <meta name="description" content="Materials de 1r d'ESO: fitxes, presentacions i documents.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
 <link rel="stylesheet" href="estil.css">
 </head>
 <body>
+<div class="pagina">
 
-<header class="hero">
-  <div class="hero-in">
-    <span class="kicker">Curs 2026–2027</span>
-    <h1>Materials · 1r ESO</h1>
-    <p>Tria un tema per veure'n totes les fitxes, presentacions i documents.</p>
-  </div>
+<header>
+  <span class="etiqueta">Curs 2026–2027</span>
+  <h1><span class="subratllat">Materials</span> · 1r ESO</h1>
+  <p class="intro">Tria un tema per veure'n totes les fitxes, presentacions i documents.</p>
 </header>
 
 <main>
-  <!-- PORTADA: una rajola per tema.
-       Per afegir-ne un: copia un bloc <a class="tema"> … </a>,
-       canvia l'enllaç (temes/tema-3.html), el número i el títol.
-       Colors disponibles: c1 c2 c3 c4 c5 c6 -->
+  <!-- PORTADA: un post-it per tema.
+       Per afegir-ne un: copia un bloc <a class="tema"> … </a> i canvia:
+         · l'enllaç (temes/tema-3.html), el número i el títol
+         · el color: c1 groc · c2 rosa · c3 verd · c4 blau · c5 taronja · c6 lila
+         · la icona (carpeta img/icones):
+             rellotge-sorra · ma-rupestre · punta-llanca · zigurat · piramide · columna · casc-roma -->
   <div class="temes">
 
     <a class="tema c1" href="temes/tema-1.html">
+      <img src="img/icones/rellotge-sorra.svg" alt="">
       <span class="num">Tema 1</span>
       <span class="titol">Títol del tema 1</span>
       <span class="peu"><span>1 material</span><span>Entrar →</span></span>
     </a>
 
     <a class="tema c2" href="temes/tema-2.html">
+      <img src="img/icones/ma-rupestre.svg" alt="">
       <span class="num">Tema 2</span>
       <span class="titol">Títol del tema 2</span>
       <span class="peu"><span>Aviat</span><span>Entrar →</span></span>
@@ -41,5 +43,6 @@
 </main>
 
 <footer>Materials · 1r ESO</footer>
+</div>
 </body>
 </html>
