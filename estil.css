@@ -20,9 +20,10 @@
   --t5a:#14A38B; --t5b:#D2F4EC;   /* verd     · Orientar-se */
   --t6a:#8A5CD0; --t6b:#E9DEFB;   /* lila     · Mapes */
   --t7a:#0E8FA3; --t7b:#D3F2F6;   /* turquesa · Què és la història? */
+  --t8a:#C2307F; --t8b:#FCE0F0;   /* magenta  · Materials adaptats (Al teu ritme) */
 }
 .t1{--a:var(--t1a);--b:var(--t1b)}.t2{--a:var(--t2a);--b:var(--t2b)}.t3{--a:var(--t3a);--b:var(--t3b)}
-.t4{--a:var(--t4a);--b:var(--t4b)}.t5{--a:var(--t5a);--b:var(--t5b)}.t6{--a:var(--t6a);--b:var(--t6b)}.t7{--a:var(--t7a);--b:var(--t7b)}
+.t4{--a:var(--t4a);--b:var(--t4b)}.t5{--a:var(--t5a);--b:var(--t5b)}.t6{--a:var(--t6a);--b:var(--t6b)}.t7{--a:var(--t7a);--b:var(--t7b)}.t8{--a:var(--t8a);--b:var(--t8b)}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -72,19 +73,42 @@ footer{border-top:1px solid var(--line);text-align:center;padding:28px 24px;colo
 .tema .peu{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--ink-2);display:flex;justify-content:space-between}
 .tema .peu b{color:var(--ink)}
 
+/* ---------- Portada: targeta ampla de materials adaptats ---------- */
+.adaptats{display:flex;margin-top:40px;background:var(--card);border:2px solid var(--ink);border-radius:18px;overflow:hidden;text-decoration:none;
+  box-shadow:6px 6px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.adaptats:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
+.adaptats:focus-visible{outline:3px solid var(--groc);outline-offset:4px}
+.adaptats .dibuix{position:relative;flex:none;width:300px;display:grid;place-items:center;background:var(--b);border-right:2px solid var(--ink);overflow:hidden}
+.adaptats .dibuix::before{content:"";position:absolute;width:230px;height:230px;border-radius:50%;background:rgba(255,255,255,.55)}
+.adaptats .dibuix img{position:relative;width:190px;height:190px;transition:transform .2s}
+.adaptats:hover .dibuix img{transform:scale(1.06) rotate(-3deg)}
+.adaptats .text{display:flex;flex-direction:column;gap:10px;padding:26px 28px;flex:1}
+.adaptats .num{align-self:flex-start;font:600 12px/1 Fredoka,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--a);padding:6px 10px;border-radius:999px}
+.adaptats .titol{font:700 36px/1.05 Fredoka,sans-serif}
+.adaptats .desc{color:var(--ink-2);max-width:52ch}
+.adaptats .peu{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--ink-2);display:flex;justify-content:space-between}
+.adaptats .peu b{color:var(--ink)}
+@media (max-width:640px){
+  .adaptats{flex-direction:column}
+  .adaptats .dibuix{width:auto;height:190px;border-right:0;border-bottom:2px solid var(--ink)}
+  .adaptats .dibuix img{width:160px;height:160px}
+}
+
 /* ---------- Pàgina de tema: apartats i materials ---------- */
 .apartat{padding-top:44px;scroll-margin-top:64px}
 .unit-head{display:flex;align-items:center;gap:14px;margin-bottom:6px}
 .unit-num{font:700 15px/1 Fredoka,sans-serif;color:#fff;background:var(--a,var(--ink));border:2px solid var(--ink);border-radius:10px;padding:8px 11px}
 h2{font:700 30px/1.1 Fredoka,sans-serif;margin:0}
 .apartat > p{margin:4px 0 20px;color:var(--ink-2);max-width:62ch}
+.apartat > p a{font-weight:700;color:var(--a);text-decoration:none}
+.apartat > p a:hover{text-decoration:underline}
 
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .card{display:flex;flex-direction:column;gap:8px;background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:18px 18px 16px;text-decoration:none;box-shadow:5px 5px 0 var(--ink);transition:transform .12s,box-shadow .12s}
 .card:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
 .card:focus-visible{outline:3px solid var(--groc);outline-offset:3px}
 .tag{align-self:flex-start;font:600 12px/1 Fredoka,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;padding:6px 10px;border-radius:999px}
-.t-pres{background:var(--pres)}.t-fitxa{background:var(--fitxa)}.t-web{background:var(--web)}.t-doc{background:var(--doc)}
+.t-adapt{background:var(--t8a)}.t-pres{background:var(--pres)}.t-fitxa{background:var(--fitxa)}.t-web{background:var(--web)}.t-doc{background:var(--doc)}
 .card strong{font:600 21px/1.2 Fredoka,sans-serif}
 .card .desc{color:var(--ink-2);font-size:15.5px}
 .card .meta{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--ink-2);display:flex;justify-content:space-between}

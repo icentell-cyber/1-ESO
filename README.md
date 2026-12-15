@@ -42,3 +42,17 @@ L'aula de Socials: web per anar penjant materials de Geografia i Història de 1r
 5. **Roma**
 6. **Orientar-se**: 6.1 Punts cardinals i direccions · 6.2 Paral·lels i meridians, tròpics i cercles polars · 6.3 Latitud i longitud (GPS) · 6.4 Fusos horaris · 6.5 Cartografia i mapes
 7. **Mapes físics i polítics**: 7.1 Pangea i plaques tectòniques · 7.2 Mars, oceans i continents · 7.3 Formes de relleu · 7.4 Mapes físics
+
+## Materials adaptats («Al teu ritme»)
+
+La pàgina `temes/adaptacions.html` recull els dossiers i activitats adaptats, amb un apartat per a cada tema.
+Per afegir-hi un dossier, segueix els mateixos passos que per a qualsevol material i fes servir l'etiqueta `t-adapt`:
+
+```html
+<a class="card" href="../documents/dossier-adaptat-roma.pdf">
+  <span class="tag t-adapt">Dossier adaptat</span>
+  <strong>Dossier adaptat: Roma</strong>
+  <span class="desc">Una frase que expliqui què és.</span>
+  <span class="meta"><span>PDF · 6 pàgines</span><b>Obrir →</b></span>
+</a>
+```
