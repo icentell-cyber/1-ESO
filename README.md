@@ -2,7 +2,7 @@
 
 L'aula de Socials: web per anar penjant materials de Geografia i Història de 1r d'ESO.
 
-**Web:** https://icentell-cyber.github.io/Prova-per-practicar/
+**Web:** https://icentell-cyber.github.io/1-ESO/
 
 ## Com està organitzat
 
