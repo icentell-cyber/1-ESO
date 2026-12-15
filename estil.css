@@ -90,3 +90,17 @@ h2:first-child{margin-top:0}
   .pagina{padding:0 18px}
   .cap-tema img{width:72px;height:72px}
 }
+
+/* ---------- Apartats dins d'un tema ---------- */
+.index-apartats{display:flex;flex-wrap:wrap;gap:8px 10px;margin:18px 0 0;padding:0;list-style:none}
+.index-apartats a{display:block;font:400 19px/1 var(--ma);text-decoration:none;background:#fff;border:1.5px solid #D9D3C3;padding:8px 12px 9px;box-shadow:2px 2px 0 rgba(30,42,90,.08)}
+.index-apartats a:hover{border-color:var(--tinta)}
+.apartat{padding-top:36px;scroll-margin-top:16px}
+.apartat h2{margin:0 0 6px}
+.apartat h2 .n{color:var(--marge);margin-right:6px}
+.apartat > p{margin:0 0 16px;color:var(--tinta-2);max-width:62ch}
+/* material previst (encara no penjat) */
+.card.aviat{background-color:rgba(255,255,255,.65);border-style:dashed;box-shadow:none;cursor:default}
+.card.aviat:hover{transform:none}
+.card.aviat::after{display:none}
+.card.aviat .meta b{color:var(--tinta-2)}
