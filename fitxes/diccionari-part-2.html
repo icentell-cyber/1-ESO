@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diccionari · Part 2. La Prehistòria · On i quan?</title>
+<style>
+@font-face{font-family:Fredoka;font-weight:600;src:url(../fonts/fredoka-600.woff2) format("woff2")}
+@font-face{font-family:Fredoka;font-weight:700;src:url(../fonts/fredoka-700.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:400;src:url(../fonts/nunito-400.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:700;src:url(../fonts/nunito-700.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;src:url(../fonts/nunito-800.woff2) format("woff2")}
+:root{--ink:#1E2140;--ink-2:#4A4E6B;--paper:#FBF6EC;--groc:#F9C93A}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:#E9E3D6;color:var(--ink);font:400 11pt/1.45 Nunito,system-ui,sans-serif}
+.bar{max-width:210mm;margin:16px auto;display:flex;justify-content:space-between;gap:10px;padding:0 4px}
+.bar a,.bar button{font:600 14px/1 Fredoka,sans-serif;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:9px 14px;cursor:pointer;text-decoration:none;color:inherit;box-shadow:3px 3px 0 var(--ink)}
+.full{width:210mm;margin:0 auto 24px;background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.15)}
+
+.cap{position:relative;overflow:hidden;background:linear-gradient(120deg,color-mix(in srgb,var(--a) 65%,#0E1A40) 0%,var(--a) 80%);color:#fff;padding:9mm 14mm 8mm;display:flex;align-items:center;gap:6mm}
+.cap::before{content:"";position:absolute;width:90mm;height:90mm;border-radius:50%;right:-30mm;top:-45mm;background:rgba(255,255,255,.1)}
+.cap > div{position:relative;flex:1}
+.cap img{position:relative;width:30mm;height:30mm;filter:drop-shadow(0 2mm 3mm rgba(0,0,0,.25))}
+.kicker{display:inline-block;font:600 8.5pt/1 Fredoka,sans-serif;letter-spacing:.12em;text-transform:uppercase;background:var(--groc);color:var(--ink);padding:1.8mm 3mm;border-radius:999px;transform:rotate(-2deg)}
+h1{font:700 23pt/1.05 Fredoka,sans-serif;margin:3mm 0 1.5mm}
+.cap p{margin:0;font-size:10.5pt;opacity:.95}
+
+.dades{display:flex;gap:6mm;padding:6mm 14mm 0}
+.dades span{flex:1;font:600 10.5pt/1 Fredoka,sans-serif;border-bottom:.4mm solid var(--ink);padding-bottom:2mm}
+.dades span:first-child{flex:2.2}
+
+.instruccions{display:flex;gap:4mm;align-items:center;margin:5mm 14mm 5mm;padding:3.5mm 5mm;background:var(--b);border:.5mm solid var(--ink);border-radius:3.5mm;box-shadow:1.2mm 1.2mm 0 var(--ink);font-size:10.5pt}
+.instruccions b{white-space:nowrap}
+.instruccions .ic{font-size:16pt}
+
+.cos{padding:2mm 14mm 10mm}
+h2{display:flex;align-items:center;gap:3mm;font:700 13pt/1.1 Fredoka,sans-serif;margin:6mm 0 2.5mm;break-after:avoid}
+h2 .n{display:grid;place-items:center;width:7.5mm;height:7.5mm;border-radius:2mm;background:var(--a);color:#fff;border:.45mm solid var(--ink);font-size:10pt}
+table{width:100%;border-collapse:separate;border-spacing:0;border:.5mm solid var(--ink);border-radius:3mm;overflow:hidden}
+thead th{font:600 8.5pt/1 Fredoka,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:left;background:var(--b);padding:2.2mm 3mm;border-bottom:.5mm solid var(--ink)}
+tr{break-inside:avoid}
+td{vertical-align:top;border-bottom:.3mm solid #CFC8B6;padding:0}
+tbody tr:last-child td{border-bottom:0}
+.num{width:9mm;text-align:center;font:700 10pt/1 Fredoka,sans-serif;color:var(--a);padding-top:4mm;border-right:.3mm solid #CFC8B6}
+.paraula{width:50mm;font:700 12pt/1.2 Fredoka,sans-serif;padding:3.4mm 3mm 2mm;border-right:.3mm solid #CFC8B6}
+.linies{padding:0 3mm 1.2mm}
+.linies i{display:block;height:var(--lh,6.6mm);border-bottom:.3mm solid #BDB5A0}
+tr.grup td{background:color-mix(in srgb,var(--b) 55%,#fff);font:700 11pt/1 Fredoka,sans-serif;padding:2.4mm 3mm;border-bottom:.5mm solid var(--ink)}
+tr.grup .n{display:inline-grid;place-items:center;width:6mm;height:6mm;margin-right:2.5mm;border-radius:1.6mm;background:var(--a);color:#fff;font-size:9pt;vertical-align:middle}
+.check{width:9mm;text-align:center;padding-top:3.6mm;border-left:.3mm solid #CFC8B6}
+.check i{display:inline-block;width:4.2mm;height:4.2mm;border:.4mm solid var(--ink);border-radius:1mm}
+th.check{padding-left:0;padding-right:0;text-align:center}
+
+.revisio{margin-top:6mm;padding:4mm 5mm;border:.5mm dashed var(--ink);border-radius:3.5mm;break-inside:avoid}
+.revisio strong{font:700 12pt/1 Fredoka,sans-serif;display:block;margin-bottom:2.5mm}
+.revisio ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2mm 6mm;font-size:10.5pt}
+.revisio li{display:flex;gap:2.5mm;align-items:center}
+.revisio li i{flex:none;width:4.2mm;height:4.2mm;border:.4mm solid var(--ink);border-radius:1mm}
+
+@media print{
+  @page{size:A4;margin:10mm 0 12mm}
+  @page:first{margin-top:0}
+  body{background:#fff}
+  .bar{display:none}
+  .full{width:auto;margin:0;box-shadow:none}
+}
+@media screen and (max-width:820px){.full{width:auto;margin:0 6px 24px}.paraula{width:34%}}
+
+:root{--a:#E8532B;--b:#FFE1D3;--lh:6.6mm}
+</style>
+</head>
+<body>
+<div class="bar"><a href="../temes/diccionari.html#tema-2">← Tornar al diccionari</a><button onclick="window.print()">Imprimir o desar en PDF</button></div>
+<div class="full">
+  <header class="cap">
+    <div>
+      <span class="kicker">Diccionari · Paraules sagrades</span>
+      <h1>Part 2. La Prehistòria</h1>
+      <p>Tema 2 · La Prehistòria · 25 paraules</p>
+    </div>
+    <img src="../img/temes/diccionari.png" alt="">
+  </header>
+
+  <div class="dades"><span>Nom i cognoms:</span><span>Curs:</span><span>Data:</span></div>
+
+  <div class="instruccions"><span class="ic">✏️</span><span><b>Què has de fer?</b> Escriu al costat de cada paraula una definició breu i clara, <b>amb les teves paraules</b>. Copia cada paraula sagrada sense cap falta: <b>els accents compten!</b> Marca la casella ✓ quan l'hagis revisat.</span></div>
+
+  <div class="cos">
+  <table>
+    <thead><tr><th>Nº</th><th>Paraula sagrada</th><th>Definició amb les meves paraules</th><th class="check">✓</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td class="paraula">Prehistòria</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">2</td><td class="paraula">Paleolític</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">3</td><td class="paraula">Neolític</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">4</td><td class="paraula">Edat dels Metalls</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">5</td><td class="paraula">Tribu</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">6</td><td class="paraula">Poblat</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">7</td><td class="paraula">Caçadors-recol·lectors</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">8</td><td class="paraula">Nòmada</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">9</td><td class="paraula">Agricultura</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">10</td><td class="paraula">Ramaderia</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">11</td><td class="paraula">Sedentari</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">12</td><td class="paraula">Ceràmica</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">13</td><td class="paraula">Art rupestre</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">14</td><td class="paraula">Enterrament de difunts</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">15</td><td class="paraula">Aixovar funerari</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">16</td><td class="paraula">Metal·lúrgia</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">17</td><td class="paraula">Fortificació</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">18</td><td class="paraula">Coure</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">19</td><td class="paraula">Bronze</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">20</td><td class="paraula">Ferro</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">21</td><td class="paraula">Roda</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">22</td><td class="paraula">Megàlit</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">23</td><td class="paraula">Menhir</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">24</td><td class="paraula">Cromlec</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+      <tr><td class="num">25</td><td class="paraula">Dolmen</td><td><div class="linies"><i></i><i></i></div></td><td class="check"><i></i></td></tr>
+    </tbody>
+  </table>
+
+  <div class="revisio">
+    <strong>🔎 Abans d'entregar, comprova que…</strong>
+    <ul>
+      <li><i></i>He definit les 25 paraules.</li>
+      <li><i></i>He revisat els accents de cada paraula.</li>
+      <li><i></i>Les definicions són amb les meves paraules.</li>
+      <li><i></i>La lletra és clara i la presentació, endreçada.</li>
+    </ul>
+  </div>
+  </div>
+</div>
+</body>
+</html>

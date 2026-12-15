@@ -59,17 +59,12 @@ Per afegir-hi un dossier, segueix els mateixos passos que per a qualsevol materi
 
 ## Diccionari de les Ciències Socials
 
-La pàgina `temes/diccionari.html` té les paraules clau del curs, ordenades per lletra, amb un cercador i filtres per tema.
-Per afegir-hi una paraula, copia un bloc `<article class="terme"> … </article>` dins de la lletra que toqui:
+La pàgina `temes/diccionari.html` té l'enunciat de l'activitat de les paraules sagrades i, per a cada tema, la fitxa que han d'omplir els alumnes.
 
-```html
-<article class="terme" data-tema="roma">
-  <h3>Fòrum</h3>
-  <p>Plaça principal d'una ciutat romana, on hi havia els edificis públics i el mercat.</p>
-  <a class="terme-tema t4" href="roma.html">Tema 5 · Roma</a>
-</article>
-```
+| Fitxer | Què és |
+|---|---|
+| `fitxes/enunciat-diccionari.html` · `documents/enunciat-diccionari.pdf` | Enunciat de l'activitat |
+| `fitxes/diccionari-part-1.html` · `documents/diccionari-part-1.pdf` | Part 1. Fonts i procés d'hominització (Tema 1) |
+| `fitxes/diccionari-part-2.html` · `documents/diccionari-part-2.pdf` | Part 2. La Prehistòria (Tema 2) |
 
-`data-tema` és el nom del fitxer del tema sense `.html`, i el color (`t1`…`t7`) és el del tema.
-
-L'enunciat de l'activitat de les paraules sagrades és a `fitxes/enunciat-diccionari.html` (dues pàgines A4: es pot imprimir o desar en PDF des del botó de dalt).
+Per afegir la fitxa d'un tema nou, copia el parell de targetes del Tema 1 a `temes/diccionari.html` (i, si vols, a la pàgina del tema) i canvia el nom dels fitxers.
