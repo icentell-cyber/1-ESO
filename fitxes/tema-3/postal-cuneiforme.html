@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Una postal en cuneïforme · On i quan?</title>
+<style>
+@font-face{font-family:Fredoka;font-weight:600;src:url(../../fonts/fredoka-600.woff2) format("woff2")}
+@font-face{font-family:Fredoka;font-weight:700;src:url(../../fonts/fredoka-700.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:400;src:url(../../fonts/nunito-400.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:700;src:url(../../fonts/nunito-700.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;src:url(../../fonts/nunito-800.woff2) format("woff2")}
+:root{--ink:#1E2140;--ink-2:#4A4E6B;--groc:#F9C93A;--a:#C98200;--b:#FFEDB8;--vermell:#D02F4A;--rosa:#FFE3E8;--blau:#1F5FD0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:#E9E3D6;color:var(--ink);font:400 11.5pt/1.5 Nunito,system-ui,sans-serif}
+.bar{max-width:210mm;margin:16px auto;display:flex;justify-content:space-between;gap:10px;padding:0 4px}
+.bar a,.bar button{font:600 14px/1 Fredoka,sans-serif;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:9px 14px;cursor:pointer;text-decoration:none;color:inherit;box-shadow:3px 3px 0 var(--ink)}
+.full{width:210mm;margin:0 auto 24px;background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.15)}
+
+.cap{position:relative;overflow:hidden;background:linear-gradient(120deg,#6B3E00 0%,var(--a) 80%);color:#fff;padding:9mm 14mm 8mm;display:flex;align-items:center;gap:6mm}
+.cap::before{content:"";position:absolute;width:90mm;height:90mm;border-radius:50%;right:-30mm;top:-45mm;background:rgba(255,255,255,.1)}
+.cap > div{position:relative;flex:1}
+.cap img{position:relative;height:30mm;width:auto;max-width:64mm;object-fit:contain;filter:drop-shadow(0 2mm 3mm rgba(0,0,0,.25))}
+.kicker{display:inline-block;font:600 8.5pt/1 Fredoka,sans-serif;letter-spacing:.12em;text-transform:uppercase;background:var(--groc);color:var(--ink);padding:1.8mm 3mm;border-radius:999px;transform:rotate(-2deg)}
+h1{font:700 24pt/1.05 Fredoka,sans-serif;margin:3mm 0 1.5mm}
+.cap p{margin:0;font-size:11pt;opacity:.95}
+
+.cos{padding:6mm 14mm 10mm;display:flex;flex-direction:column;gap:5mm}
+.dades{display:flex;gap:6mm}
+.dades span{flex:1;font:600 10.5pt/1 Fredoka,sans-serif;border-bottom:.4mm solid var(--ink);padding-bottom:2mm}
+.dades span:first-child{flex:2.4}
+
+.card{background:#fff;border:.55mm solid var(--ink);border-radius:4mm;box-shadow:1.4mm 1.4mm 0 var(--ink);padding:4.5mm 5.5mm;break-inside:avoid}
+.card > :first-child{margin-top:0}.card > :last-child{margin-bottom:0}
+.titol-card{display:flex;align-items:center;gap:2.5mm;font:700 12.5pt/1.1 Fredoka,sans-serif;margin:0 0 2.5mm}
+.titol-card .ic{display:grid;place-items:center;width:7.5mm;height:7.5mm;border-radius:2mm;background:var(--a);color:#fff;border:.45mm solid var(--ink);font-size:10pt}
+.instr{margin:0;padding-left:5mm}.instr li{margin:.8mm 0}
+.vermell{color:var(--vermell);font-weight:800}.blau{color:var(--blau);font-weight:800}.negre{font-weight:800}
+.atencio{background:var(--rosa)}
+.atencio .ic{background:var(--vermell)}
+.checks{list-style:none;margin:2mm 0 0;padding:0}
+.checks li{display:flex;gap:2.5mm;align-items:center;margin:1.5mm 0}
+.checks li i{flex:none;width:4.5mm;height:4.5mm;border:.4mm solid var(--ink);border-radius:1mm;background:#fff}
+
+/* Preguntes */
+.pregunta{display:flex;gap:4mm;break-inside:avoid}
+.pregunta .n{flex:none;display:grid;place-items:center;width:9mm;height:9mm;border-radius:2.6mm;background:var(--a);color:#fff;border:.5mm solid var(--ink);box-shadow:.8mm .8mm 0 var(--ink);font:700 12pt/1 Fredoka,sans-serif}
+.pregunta > div{flex:1}
+.pregunta .enunciat{font-weight:800;margin:1.2mm 0 1.5mm}
+.pregunta ol{margin:0;padding-left:6mm}.pregunta ol li{margin:1mm 0}
+ol.lletres{list-style:lower-alpha}
+.fletxes{list-style:none;margin:2mm 0 0;padding:0}
+.fletxes li{display:flex;align-items:flex-end;gap:2mm;margin:3.5mm 0}
+.fletxes li span{white-space:nowrap}
+.fletxes li i{flex:1;border-bottom:.35mm solid #9C947F;height:5mm}
+.especies{text-align:center;font-style:italic;margin:2mm 0 0;line-height:1.8}
+.especies span{display:inline-block;font-style:italic;background:var(--b);border:.4mm solid var(--ink);border-radius:999px;padding:.6mm 3mm;margin:.6mm}
+.situacio{font-weight:800;font-style:italic;background:var(--b);border-left:1.2mm solid var(--a);border-radius:0 2mm 2mm 0;padding:2.5mm 3.5mm;margin:1.5mm 0 2mm}
+.paraules{display:flex;flex-wrap:wrap;justify-content:center;gap:2mm;margin:2.5mm 0 0}
+.paraules span{font:700 10.5pt/1 Fredoka,sans-serif;letter-spacing:.06em;color:#fff;background:var(--a);border:.45mm solid var(--ink);border-radius:999px;padding:2mm 3.5mm}
+
+/* Llista de casos (fonts) */
+.exemple{margin:0;border:.45mm solid var(--ink);padding:3mm 4mm;background:var(--b);border-radius:2.5mm;font-style:italic}
+.comencem{font:700 20pt/1 Fredoka,sans-serif;margin:2mm 0 0;display:flex;align-items:center;gap:3mm}
+.dues{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.casos{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1.6mm}
+.casos li{display:flex;gap:3mm;align-items:flex-start;background:#fff;border:.45mm solid var(--ink);border-radius:3mm;padding:1.6mm 3.5mm;break-inside:avoid;font-size:11pt}
+.casos li b{flex:none;display:grid;place-items:center;min-width:7mm;height:7mm;border-radius:2mm;background:var(--a);color:#fff;font:700 10pt/1 Fredoka,sans-serif}
+.casos li.repte b{background:var(--vermell)}
+.casos li span{padding-top:.4mm}
+.subtitol{display:flex;align-items:center;gap:3mm;font:700 13pt/1.1 Fredoka,sans-serif;margin:3mm 0 0}
+.subtitol::after{content:"";flex:1;border-top:.5mm dashed var(--ink-2)}
+
+/* Notícia */
+.noticia{background:#fff;border:.55mm solid var(--ink);border-radius:4mm;box-shadow:1.4mm 1.4mm 0 var(--ink);padding:0;overflow:hidden}
+.noticia .diari{display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:#fff;padding:2.2mm 5mm;font:600 9pt/1 Fredoka,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.noticia .dins{padding:4.5mm 6mm 4mm}
+.noticia h2{font:700 16pt/1.12 Fredoka,sans-serif;margin:0 0 2.5mm}
+.noticia .entradeta{font-weight:800;color:var(--a);margin:0 0 3mm;padding-bottom:3mm;border-bottom:.4mm solid #D9D2C0}
+.noticia p{margin:0 0 2mm;text-align:justify;hyphens:auto;font-size:11pt;line-height:1.45}
+.noticia .gl{text-decoration:underline;text-decoration-thickness:.35mm;text-underline-offset:.8mm}
+.noticia .gl + em{color:var(--ink-2)}
+.noticia .ficticia{text-align:right;font-style:italic;color:var(--ink-2);font-size:10pt;margin:0}
+
+@media print{
+  @page{size:A4;margin:10mm 0 12mm}
+  @page:first{margin-top:0}
+  body{background:#fff}
+  .bar{display:none}
+  .full{width:auto;margin:0;box-shadow:none;background:#fff}
+}
+@media screen and (max-width:820px){.full{width:auto;margin:0 6px 24px}}
+
+.materials{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}
+.mat{background:#fff;border:.55mm solid var(--ink);border-radius:4mm;box-shadow:1.4mm 1.4mm 0 var(--ink);padding:3.6mm 4mm;break-inside:avoid}
+.mat .em{font-size:20pt;line-height:1}
+.mat h3{margin:1.5mm 0 1.2mm;font:700 12.5pt/1.1 Fredoka,sans-serif}
+.mat p{margin:0;font-size:10.2pt;line-height:1.4;color:var(--ink-2)}
+.pas{display:flex;gap:3.5mm;align-items:flex-start}
+.pas .n{flex:none;display:grid;place-items:center;width:9mm;height:9mm;border-radius:2.6mm;background:var(--a);color:#fff;border:.5mm solid var(--ink);box-shadow:.8mm .8mm 0 var(--ink);font:700 12pt/1 Fredoka,sans-serif}
+.pas h3{margin:.6mm 0 .8mm;font:700 12pt/1.15 Fredoka,sans-serif}
+.pas p{margin:0;font-size:10.8pt}
+.passos{display:flex;flex-direction:column;gap:3mm}
+.missatges{display:flex;flex-wrap:wrap;gap:2mm;margin-top:1.8mm}
+.missatges span{font:700 10pt/1 Fredoka,sans-serif;letter-spacing:.06em;background:var(--b);border:.4mm solid var(--ink);border-radius:999px;padding:1.6mm 3mm}
+.alfabet{margin:0;text-align:center;break-inside:avoid}
+.alfabet img{width:76%;margin:0 auto;border:.55mm solid var(--ink);border-radius:3mm;display:block}
+.alfabet figcaption{font-size:9.4pt;color:var(--ink-2);margin-top:1.4mm}
+.alfabet a{color:var(--ink)}
+.esborrany{border:.55mm dashed var(--ink);border-radius:3.5mm;padding:3mm 4mm;break-inside:avoid}
+.esborrany h3{margin:0 0 2mm;font:700 12pt/1 Fredoka,sans-serif}
+.esb-fila{display:grid;grid-template-columns:repeat(14,1fr);gap:1.4mm;margin-bottom:2.2mm}
+.esb-fila i{display:block;height:15mm;border:.35mm solid #BDB5A0;border-radius:1.4mm;position:relative}
+.esb-fila i::after{content:"";position:absolute;left:1mm;right:1mm;bottom:3.2mm;border-bottom:.3mm solid #D8D2C2}
+.esb-nota{font-size:9.6pt;color:var(--ink-2);margin:0}
+.atencio p{margin:0}
+.checks li{font-size:10.6pt}
+</style>
+</head>
+<body>
+<div class="bar"><a href="../../temes/primeres-civilitzacions.html#apartat-1">← Tornar al tema</a><button onclick="window.print()">Imprimir o desar en PDF</button></div>
+<div class="full">
+  <header class="cap">
+    <div>
+      <span class="kicker">Activitat · Tema 3 · Mesopotàmia</span>
+      <h1>Una postal en cuneïforme</h1>
+      <p>Felicita les festes com un escriba sumeri</p>
+    </div>
+    <img src="../../img/activitats/postal-cuneiforme.png" alt="">
+  </header>
+  <div class="cos">
+    <div class="card">
+      <p class="titol-card"><span class="ic">✉</span>La teva missió</p>
+      <p style="margin:0">Heu d'elaborar una <b>postal de Nadal</b> felicitant el <b>bon Nadal</b>, l'<b>any nou</b> o el <b>solstici d'hivern</b> a un amic o amiga, escrita amb <b>escriptura cuneïforme</b>!</p>
+    </div>
+
+    <div>
+      <p class="titol-card" style="margin-bottom:3mm"><span class="ic">✋</span>Podeu fer l'activitat amb fang, plastilina o paper!</p>
+      <div class="materials">
+        <div class="mat"><span class="em">🏺</span><h3>Fang</h3><p>Com els escribes de debò: fes una tauleta plana i marca-hi els signes amb un punxó o un llapis amb punta.</p></div>
+        <div class="mat"><span class="em">🟠</span><h3>Plastilina</h3><p>Aplana la plastilina com una tauleta i grava-hi les falques amb un escuradents o la punta d'un bolígraf sense tinta.</p></div>
+        <div class="mat"><span class="em">📄</span><h3>Paper</h3><p>Dibuixa una tauleta en una cartolina i escriu-hi els signes amb retolador. Pots decorar-la per fer-la més nadalenca.</p></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="titol-card"><span class="ic">✓</span>Com ho fem?</p>
+      <div class="passos">
+        <div class="pas"><span class="n">1</span><div><h3>Tria el missatge</h3><p>Pensa a qui la vols enviar i escriu un missatge <b>curt</b>. Per exemple:</p>
+          <div class="missatges"><span>BON NADAL LAIA</span><span>FELIÇ ANY NOU</span><span>BON SOLSTICI</span></div></div></div>
+        <div class="pas"><span class="n">2</span><div><h3>Tradueix-lo al cuneïforme</h3><p>Busca cada lletra a l'alfabet de la pàgina 2 i copia'n el signe a l'esborrany.</p></div></div>
+        <div class="pas"><span class="n">3</span><div><h3>Fes la postal</h3><p>Escriu els signes a la tauleta de fang, de plastilina o de paper. Els escribes escrivien <b>d'esquerra a dreta</b> i en <b>files</b>.</p></div></div>
+        <div class="pas"><span class="n">4</span><div><h3>Decora-la i signa-la</h3><p>Afegeix-hi algun dibuix d'hivern i, al darrere, escriu el teu nom.</p></div></div>
+      </div>
+    </div>
+
+    <figure class="alfabet" style="break-before:page">
+      <p class="titol-card" style="text-align:left;margin-bottom:3mm"><span class="ic">A</span>L'alfabet cuneïforme</p>
+      <img src="../../img/activitats/alfabet-cuneiforme.jpg" alt="Taula de correspondència entre les lletres de l'alfabet i els signes cuneïformes">
+      <figcaption>Correspondència aproximada entre les nostres lletres i els signes cuneïformes. Més informació: <a href="https://sites.google.com/view/epvdopazo/taller-de-arte-y-expresi%C3%B3n/02-mesopotamia/escritura-cuneiforme">web de l'escriptura cuneïforme</a>.</figcaption>
+    </figure>
+
+    <div class="esborrany">
+      <h3>✏️ Esborrany: escriu una lletra a cada casella i, a sota, el seu signe</h3>
+      <div class="esb-fila"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="esb-fila"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="esb-nota">Deixa una casella buida entre paraula i paraula.</p>
+    </div>
+
+    <div class="card">
+      <p class="titol-card"><span class="ic">✓</span>Abans d'entregar-la, comprova que…</p>
+      <ul class="checks">
+        <li><i></i><span>El missatge felicita el Nadal, l'any nou o el solstici d'hivern.</span></li>
+        <li><i></i><span>Cada lletra té el signe correcte de l'alfabet.</span></li>
+        <li><i></i><span>Els signes van d'esquerra a dreta i en files.</span></li>
+        <li><i></i><span>La postal porta el teu nom al darrere.</span></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <p class="titol-card"><span class="ic">i</span>Sabies que…?</p>
+      <p style="margin:0">Els sumeris van inventar l'escriptura cuneïforme cap al 3250 aC. Escrivien amb un punxó sobre tauletes d'argila tova, i els signes tenien forma de <b>falca</b> (en llatí, <i>cuneus</i>): per això en diem <b>cuneïforme</b>.</p>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
